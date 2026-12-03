@@ -1,240 +1,366 @@
 [
   {
     "url": "https://t.me/avenuemp3/1953",
-    "timestamp": "2026-12-02T12:09:20.131Z",
+    "timestamp": "2026-12-03T15:31:08.700Z",
     "text": "<html><head></head><body><div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">Young Nudy выпустит новый альбом «Just Doin Me» уже 28 октября<br><br>Работа будет пропитана атмосферой «SlimeBall» и «Sli'merre» с Pi'erre Bourne<br><br>Гостями станут 21 Savage, Fatt Smaxk и JID<br><br></div></body></html>",
     "media": [
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/iZCiiVYNNRMIftmy_mDjN-rqrL0qTN2jQpMu6PTfSv8wnZo7hWJExaz6pi-QZuWLBHitr3cY5wGD88ZpLqob8LAXf8er1e7EK67plK_Lb3NvmeeKILjGcqNAWQsjiXERMf73-yNFMAMsh9X1ZMr29YNiGcG7oLBEnRvk1edSFZO5Jq5az4eDgt0IEh8400qZAvxARm8QanRrfk-djZ07w7WZX6VGcwwQUQjhiyR0kvY5rnb8w-69RBNczyUafyH_kpkgYK9V9WIrmjSsxipBZwK3u_obk8toGx-rikM4u3C8GJVLniLWb_xt5rjxfdrBtEWORgdhjcYOTLNSF56h6w.jpg"
+        "url": "https://cdn4.telesco.pe/file/ZTKCblZAzZpwKhkWoGmEUO-qPwyuDWf2wxOjSsOaCBGCJ2i0M8_azE-Z4UyGTuKcUkIbmrlMxDIIAq0wjLMaWoZ0H-0TA2N_2dps3z2anqM5of56XyLiiRMwYtdtsoQt1V77aPullXcHPjjIFwWDPaU2TDRYAqXHQzQpSEERFJzxJ9Bhe22NdNYzBtKdbvtixHR9dPcrYePdzR_cDV4tQjhVzJPLKwrGw2t7sDYnkBNlOXvhNnbTerrPEZAzSOSNV4Xiup02lMcOzVTMDpgsn4nU_ob-reBXv2tWTA5yAAlw2Ptu-vVZCWflIrTLjE0XNzNx63hoBMAIurJP_ETjPA.jpg"
       },
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/TOqgsxiR1nQtb5uV7zG9Ei-FaBMu2rkMJk3dnpma41aKmnnfajOcIR8fXTaxU4hBRKSoLbXJMGGVOueNHZ6zd-ZzJ3K5uz1R-WPJOBpP2-VeQqCdTu-iDWS_eVigduA5vk-_aMeH-JdYE2U79eoC4NWuiUHaizew8r-HhCuJcq9kpDgy3KxMc8NZu8H-ntbiDzxCb1eqZs_Skk8UrSRIKFJD87EQsqYttFqmMxW2I69x5z6oEM7Po_TThHIo25O9sN2HR_eHOVv1HpWxrWdfvAAgGLTCipzYAc4_mdsBnerDTuV_dPgBW7o6Txr8L-0m496ZuGDUVw5Xh9o1QJqp4g.jpg"
+        "url": "https://cdn4.telesco.pe/file/AhijOeH22hPwwIpGbRloy42O0Q9q-ldnYHS5vnd4mx4MAbFXhpPve-YwlOy-YpYUCTgUcS518ikiYRB9sLCDraDCXp1UVhO7eohPdUBt5DKavwMUE6Ie3AQRwvV5cKRV8HlhbrYcs0_uW-SIAAHhKArNgiSqgTWZGArck6VqIJ6E5WxhJg1D9oqoVBO9K8nAzxzndLkiN1-VBAQeTn0r0jUlgXWsNNyBirUf1WZmLvK1-F34KecIhA6lgtjwr8LvMA7TtTQWA7sRxaXt8XGh_FD4lE92Z0mMsX5Tre0wYjv7a8qVBi_svgYpwk8v4UX13LBZoW_YIkARcvKgALEpvQ.jpg"
       },
       {
         "type": "video",
-        "url": "https://cdn4.telesco.pe/file/59e6e0a36a.mp4?token=T27dxU252kqL2pZgkveEhhIBt8Z2tr4qd6WzN78HX3YZ-b3OYegU8Q1fCG-RLOs7yeos-A7_f4oBuehne_oj-siJts0HOHjaC6Oc5lZcplfCYXMyhSt13MkzvLYhvGFj9BJV16GyDUcfLp1QPhnmSeeTmfehHZ5CgTMsrcqCxFHz_q7JZX5VwGcdYLv6wiEHobmVOkIsVZQWzn15EYtUp6Hvg7bMW7t54oROEd4lkqg2Rv-a1OfhiquAGy5Md8kznjwyWCl2zNFp3uVBfGEgNxXY9_hgzKsId-ZancF2wFkiSDiXPZglf15G2rqEipc1uraMnuLrHvtpthgs8unWng"
+        "url": "https://cdn4.telesco.pe/file/59e6e0a36a.mp4?token=O09SoX_AtrRKWXevyk38ko9x60IoyZbHkIMbDzMk6XSFXMzucNnqQYl0sXqxasDYzCfIKJv8P4Jdh2LgKLSchs6gLixqCp-x_VXLju-5T4Cu8eIM4_vQx94i8UTziJHjL_91E01Dfwgv3ADWlPblHaQlX_AiwRZOzQlIInVnbgEIOB6hOozdp8Yz0QodSdLpcfnxg6xjFJeTJTDfZnS4WdHKRNbuhuG96RNaKJ7uhtL_tsGlLIOkU8lS59TBLtCxL1lN2ujsjD-VTGRsxVRvvWbDHL37aXEd6YknmIrCqUeUMasBwdU8fZAVpShohAbs8nuzRnmDiWOSCNJ4BpYQkg"
       }
     ]
   },
   {
     "url": "https://t.me/avenuemp3/1949",
-    "timestamp": "2026-12-02T12:09:20.129Z",
+    "timestamp": "2026-12-03T15:31:08.699Z",
     "text": "<html><head></head><body>Фанаты все ещё не могут поверить, как Che пришло вообще пришло в голову засэмплить трек Future - «Photo Copied»<br><br><blockquote><i>– Не буду врать, но у Чейза явно хороший вкус в музыке</i></blockquote></body></html>",
     "media": [
       {
         "type": "video",
-        "url": "https://cdn4.telesco.pe/file/ee9d1666aa.mp4?token=FRDDq9OvmI-bt02D49cVrst2n2LFQKv3Mgxsu7p5fG25YHusO3WrLV-Ti5pAl5Y7J8qKDGJDcI_ysdXFRdQmSxr1sqVe0UUuW53nAYKToW0WUo8vdQJQ25MDFwnV_EFzd_cn1gnrqmmoJqbAxhYpg1tN3AmXNRyQ2oN4zfkz2gORvrr7kiCU_GmGxZ55bGzmvLr52kMYKTD7HxAWs_75KNjd84JGDxxCI4fKCp7moIfKHpBmfojnBIzI_poiSnCmZaCv0AlsZjz13uqMJCJAYocj_HTR_vhCKrJNMEpkiqD2FM-RuhMQC7935GbX9NFZXjO_4obZfZ4YKQXUH6xWrw"
+        "url": "https://cdn4.telesco.pe/file/ee9d1666aa.mp4?token=Rtnd5eO7xcmrJcFpyojiidDbelEB4eEzaSmUWygP3V9Dk_O9mk85RwmZDiWyaLfOYeR15-bETXJSsVPUHkjXgrxcxsEq8UeQyG-yRsuv5_s7GC0KGBJYtGt05y9v83Omq7UWBL8oyEfV7YDfcmoxO_IIJ7A7--ub8IS3GQm2rfwqh6Wirk2OG9sSglxnNm3-4cLblG2PGBZR9LTJm96koszSx63pbjW53qnOC7nOe-SQcPlh3mubJ_f6dd-VbwiPv_2OPmo8VVhH1dpR-v6C5XetE8oDE3DX0EepF5m-VhmNHYFM7Ce5oPn2Czm7woNX8BuN2xvZy9WVb-XhqMKeyg"
       }
     ]
   },
   {
     "url": "https://t.me/avenuemp3/1946",
-    "timestamp": "2026-12-02T12:09:20.127Z",
+    "timestamp": "2026-12-03T15:31:08.698Z",
     "text": "<html><head></head><body><div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">Рэпер Devstacks удивил слушателей тем, что при создании битов использует живые музыкальные инструменты<br><br>Так, например, для трека «I See Dead People» он записал звучание настоящей виолончели, хотя мог бы спокойно воспользоваться готовым электронным пресетом в плагине<br><br><i><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29DA4.png')\"><b>❤️</b></i> - спасибо что ты есть</i></div></body></html>",
     "media": [
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/b62393wAIMLtteAbLoDRcdv45MBBR2PpOCiJRxP2PgtTrIZIzqw23mJlH7iNpTvUOl8PLj6yfnYGelM3ymhqtL5l_Qs3pNVPXFVyFrn_iNK08t6i34NlTkL8jVRbh3lS38-j5Q1Lqtt7Mdms5CdIuCbqNiq2396Ca5tvPT4HYmdtheOlKy7Sluwk_Ktimx4D11knzknxVwMqAxaawAHEQ5BLKB-u7o_B3BkY9Lr04MpKjNJtfwIZ2A5CXZzRSQmnbCtHo7AAHl62wsFVlBzqZOeN9qVA8E3p2FPjJ7FdR0E3af3F7zn3HLQ0oEz6DR0ntkFXPadfr7lFlovlOzB-iw.jpg"
+        "url": "https://cdn4.telesco.pe/file/ZG0bo3JzHzO0IYU9vqLav_t0h6uul3TZoAG0hzfE-Ws2WM--lDUr_kwmRl8qXi9-EmS2wuLtrnimNzRXovve97sGNttkKiwb0g7mTw56RihRZS3ZCbWeq_tve6clos9Z1KSx0j_ZcLJoU80IoudbAVEIw9MyNZ_SC-SoLtibS4bk44HkLxxQ7XLi9-yNI95QoF_EIRlsPmkqg88R0EEAGFnhqWymPYuN6HYTV-Xo4RZJrtyoIDyzlmmPLa4ltOL6wtpPgM9YC5ZoYxcWDgEWsEfcmHw-eqcIMOSVUvgt_YlX2VFnPoeX3WUf1OnEU1_-M3alsmYXtTH4tnzEypEOmw.jpg"
       },
       {
         "type": "video",
-        "url": "https://cdn4.telesco.pe/file/fdd9306434.mp4?token=Xn8UjZhgNPAo1_fKbkIwZoUSH9h8pkpTVRbzBjoLsBuTFtIjJvBy5wr6-nHXUiclscWNOvpC4MWBlndjNFlkAWrQt53p3h5kvwGvwh-zhs2VM6cAlPHBVjlDEWJkSHuYJ8U4ZidjZXneLd1HeYOo0B0i8SwlUHR9ffk5mHBbuwbGeVcGERMi7KJ-L3UHonJxv_rt4zoA-NnXPdyVq1q8Mk7TZvnPYrsTGwOh1zAPOE1Q2lihMQ2OLg-zJ4KZddrHjsQ2zIXHoBca224_bZvQ0tE7YORVDfJ3tVw4HtlVPBlXZFSsMCRmLXe2kxhBN829ibVR_4_KqAMtA3E4FQCUTg"
+        "url": "https://cdn4.telesco.pe/file/fdd9306434.mp4?token=KhaaRxYpGSsHWQ4Z7pNCyk3-v-5OFDRniaJ8QpOZYUrz33WHBr5mdXyCmfDWHPrFGt06pK_JKqgRHb_z-qZNBRLjdD2R-BSA3TaBIpVEa6ac1HNDd4BZnVuOIXI6sTxk-_a__4CCytZl4BJtv7Rc5-duuDoI9dnkNyS_yXv9KQT9pUvBynN5c-_gYp7-oBPx-iofk9LPidzb65HImmWSDO1HR0xAfDKEJ2YHN0HLZa4VdT3ePcssKNlt8DSSp0R8P4ImQJII6QHbjuyuBgpy0-xVgbmzHBI9ScRmf1WiBGQDVop8snAOv3zzwlf0XnXqNM7Vt7lMCyUZXAW-73L4WA"
       },
       {
         "type": "video",
-        "url": "https://cdn4.telesco.pe/file/023e287333.mp4?token=njlhRLgObG9ip6zcROVjt8mPPpUP09LbsEcU_RyyFC26ApFTO6Nsr1wHqO8XL-XQn4nYHj95mtXEg9Dk2D-5pDRS5gw7qIt1B0LJ39Bnji217xA0_a8RNtcNkjtlZwGLF-79gsWjhP6J5xfyQdN08xiLhMwBiSqIL6nzEeF1Up3F4Z2sl7mVGCfo7u04L1G01mJVycF7oqoULiTRXlT82Kea1ItEabWYB20Hh4IiFC_ddL4Ulu3aV0zTfz1FWz5ZJPNmleXDFYTj9HafqcHBdu7jtXa7ICfyf3ZfUXXTU19oQ8X8r3o_eZRGn5kNeOY81A0UUNT5LYr7lGZLJWn3qg"
+        "url": "https://cdn4.telesco.pe/file/023e287333.mp4?token=sw6cbi3P4S2zve4jKd-dfaLA3keW0d7o7PRcjFmsEfA3vpKnikxPxn0LxyUi3HxbG9M4vpm2yRQWKfmxGHSEVKS4PX3pUuC3os5GNtceufHT9WWMka0liurEmmmkBjl_7DEn81WADgoCMU68OOLxqKmzP1bCFLQqQ3WhWqYzmJgPKKd95IvG04G-b2-ycKtWD9uYqW1HlANfYFsbC5-VZFQljqUhkhkW0GDa6Cf-7yPdgj_hgQGI2I37akxF1HX8JgCqa0RnODESv9YbP7oDi2lf7Fs3BC8eP15_jw-sttDk4w0VXkBWuubPG42zc3gh9KrFWzTw1-x9CcEkLy1eKQ"
       }
     ]
   },
   {
     "url": "https://t.me/avenuemp3/1943",
-    "timestamp": "2026-12-02T12:09:20.125Z",
+    "timestamp": "2026-12-03T15:31:08.693Z",
     "text": "<html><head></head><body><div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">diamond* не платит за биты<br><br>Продюсер Tyekoo не сдержав эмоций выложил видео, где признался, что спродюсировал треки «GG» и «STFU» для звезды ØWAY, но не получил ни гроша:<br><br><blockquote><i>– этот н*гга diamond выпускает клипы на треки, которые я спродюсировал и я такой сижу дома смотря на это все словно неудачник, брат. всем на меня п0х*й, бро. всем на меня поеб@ть... это видео посмотрели 31К человек и всем все равно на меня, брат. я абсолютно НИКТО. Я ЛУЗЕР. Я ПОЛНЫЙ ЛУЗЕР... у меня всего 50 подписчиков, посмотри сам на это...</i></blockquote><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9294.png')\"><b>💔</b></i> - суровая реальность битмейкеров</div></body></html>",
     "media": [
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/Zjdn4waU8FwOtwJdFd2DlDAP-OnJrpJjHiFocPvu3Qdxq5ewfIielOFv6LfwtP6FotVYaLDcZfeZ0121OclV23rpEB47sKvjizmfCktXiDZYlRTbCaOGMTGNeyX7LgN_Xvshedu0QqeEP-knmFD-XERbE7hkf1iJfbg447K_7aZmpCglBGmeo_KllvQMNPy9Ooej2s2nj4j-MsoJcbFsjv12h33hLhkKXKBstgPAo7_4-zYEpdh-ufNEmQdiDM0s_Y6kNUNJ_rIy6RTuVaxbY-78-v7Mi0yc27aZkwF1-suPK6nk1rTDlZlDTk7AuCGTEpmdbO_lFunV5eJ2Su37qA.jpg"
+        "url": "https://cdn4.telesco.pe/file/VnhVzR7CbeAozgecX7GJNvAdW8uGGCat6yE8z3U9frSWilz6Vt0TUM-EvDCd4J4B4GayYE_cINDRa1kZ36fsQfjGyUVZz9gXZErKEhKJVC9hReFqO8mclWRc0la2Sr3OBZCoS4o0I6Hd_gKlT1qOljo0-_0oMVIs9G_Uej1sVcDSTNTAlUCs_h9clwlkZUWU8pgAFgBp5O45oiCtv5hwHFClG0e89P7jPko0MH2Lc5xveEbf6ByV99ooTm3TCGZ0532XWlQwxHH4FV17xuK35dm3cKRNeWmFempWR1IUIpC7aV6cDkoo8hfqd7S8rWEMDqoQU2UZx3HmevSeoTZQMw.jpg"
       },
       {
         "type": "video",
-        "url": "https://cdn4.telesco.pe/file/ddd8143f7e.mp4?token=vvvobEOOvFol-jpqFQAJjYaFhO3d9ZkwoPtI2IkllCUEv-NxEi1ZYkYlsWxDLtWqRlWRuA6EJW7uOBR9zPt_uOP4LJwhzUBm0O-Z2T9dxZPspFIR-DBNVNKe0bSMk6BiAviwu7KLNbhmmuKAykxo3JPuBf_IByqH8sPn8ajJOJiXdWc0WKjQ-bdZdaU9wDbecifmQXfwbvyapICyt0wkA3zjOE6wO6hfKKSkYBghEhrWCuOWu3zaTW8edXU9ZzPWCgRmPH2p2zG1gitFibhumQyKTpcNLYrtL4un_eZha1XxlrjZFGfgK9J3Y57UcBAYcsrhvYOdIxTyBmxW-NVhcA"
+        "url": "https://cdn4.telesco.pe/file/ddd8143f7e.mp4?token=gD1A7ugE0lJBAS5ePJiQgTUBh4_XSWLaDMSYKh96LoLHi238ZLTY7Z-JChnK6MlVEETpxHn2LhKTT8t5OZyxjyt0CK7Zg4PSI1JbaXwaVgdTjYTPzZaBp2CDQ8PsPi1EyPiRLEgAtmIQ8wY7JEh9BmMCSjUyktdeFdwb1zU4gTEjwgZVJtoyrt5v0lZLFfYtB6ZwenU1KCdN5VsjhkA9rjGueQFHaVlfP25hojAfj1revVT2M63AzM1nCdtF2SAlNXPzUxbms9l3w8OllddwX--Mgb6MZbIPDmzfUh3B70t40J9xUeK5VtXoYZk8eApvduQy1VYi3lt3jdSTeHMAAw"
       }
     ]
   },
   {
     "url": "https://t.me/avenuemp3/1942",
-    "timestamp": "2026-12-02T12:09:20.124Z",
+    "timestamp": "2026-12-03T15:31:08.689Z",
     "text": "<html><head></head><body>Nettspend тусуется с битмейкером F1LTHY и вайбует под трек Playboi Carti - «» ... но особо внимательные заметили, что он угашенный<br><br>Напомним, что рэпер публично заявил об отказе от н@рк0тик0в и выбрал трезвость в августе 2026 года с целью побороть зависимость<br><br><blockquote><i>- бро был трезвым всего неделю<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA4A3.png')\"><b>🤣</b></i><br><br>- бро не юзал всего сутки<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F98AD.png')\"><b>😭</b></i><br><br>- теперь ему следует удалить трек про трезвость «sober»</i></blockquote></body></html>",
     "media": [
       {
         "type": "video",
-        "url": "https://cdn4.telesco.pe/file/7928dfb5e0.mp4?token=aUbZJs2e673EVN90PUES3poIxt9nwVGpjjJshzVeq_O9dYUaKsukydMata8JiEEqCVlnYVmhuLLNKfR8sBA2JGGO7uTEHYmeKYX7VDa42n4ccTus-zVPk2qmfoGddnp25SxxTPsYNfR2mBMNeyldTrl8yI6kZLY0BayX8SWrfFUSWPl1dZ_gE5kKyt92jA-PZ8jr42GDyLYavqxYOmp6Q5kSNSvye8gOG3lcH0w3XK61amkQdN04R_CiVmyyqJpWwwFjd5AWkG8hsoCLrgP-E5DksBTWRGpbmBVFIxZC40iA2HfwiXN5nXSDlQA_gksyeOaOm8LY2h4XDHCMgY6FKg"
+        "url": "https://cdn4.telesco.pe/file/7928dfb5e0.mp4?token=A1HMCO0yNU5s7-2AEbcyYUz31bpCn87pX9LgcvjJ9f9H2dm0p3NdUsR_wWEPlqZhJU1iqBquP2c_D556WTamliRha89PxOQBhqhXpCU9rDl7x-nN4e3NCIAO12PHUTwK73b5lSAgxpXSZlDh5CMrry7KO5Qphpc9j2JnPdoU4O6aSnnzLxs2FOoPaHFIcf4jxCrGc7jhLbVLY7swfJ5vk7sXdyJxGIpZk89TweskQhN1xoRBw6l37tsGR3migFI3uFqZuBEjKE-5F0peE19_ZfBRyslbQZvZ4gw3S3DwTWIekiJLZz6f2GIN1sCHu-MgmDjNR7zmh2XnwcWyqYPf2Q"
       }
     ]
   },
   {
     "url": "https://t.me/avenuemp3/1940",
-    "timestamp": "2026-12-02T12:09:20.123Z",
+    "timestamp": "2026-12-03T15:31:08.688Z",
     "text": "<html><head></head><body><div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">Tezzus, diamond* и Sk8star стали амбассадорами бренда Adidas<br><br>Совместная линейка одежды ØWAY с немецким брендом будет доступна в начале октября</div></body></html>",
     "media": [
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/G9bOX5_DPas0OMwXiwUWVnojXwtlfUGgkcXZamSi62nGfc3JWHUUkt0tigudw0zmA-5itLBncWYDuN_4MgpXpdRZnSZl4nGufTK_a3XLN2kzWXtJ_-wYBvWWudYuOD4Zc6ffrg0igMv2uIIsHihcAFZL7AQfVD5psU14Iro-IBfLpr8wSSnj3GncbArxCx3yMd7ZFB3Tt33U5XjRAZe4JgNieunv3Mzll6ssgTbyxnycT_o_SIoAwMM_Rsep7LiZsdsMgoWEk9MHGK8QU9Wi3SGhHkLc1EZ4EmoMWj0-63ZBElA62WnsjV_HpT-GpGzZJu46p0OhIqKcok0jokHvbg.jpg"
+        "url": "https://cdn4.telesco.pe/file/Af0HxK0ClqUkvL9kZymznh337cdzQgnhSFBznir6rphgJall-t3Q90y154o165eb2Lqs2_bJFQD5Sq56CSzkVBU4tDbdqmEfX7AMk6NPdtXAsAnuQ8DRMFvlZxUqrE61kj7VENeq-TkpPYfmTrIa9rXpkCDsStt-uiRPFp4MLeMj-Yeza3aVSCsNAETIh9cagTPLfF5FEr-_6o8bz7jrkCgEGP7kO97KkQhaROEd93uzzYNkkeIjpq4S9vvhlLyMys_0xmQdGV3XDPF7CytzCLiGSfXMAdioJanRZjJpNtZ5uIQXhkKuJL2Lyz98bdkNYW8ZxtBSpIAojKZTyRyJ9w.jpg"
       },
       {
         "type": "video",
-        "url": "https://cdn4.telesco.pe/file/4c849b6c7e.mp4?token=JGW_HTUMwVscvU3Ona27us8kYeT3OC64y1s26A7vNvMLbNKAhPK8tldLIJw-2vulH7fLdg3hjegFtx6bdq2Y6lOccR49UKKPB2wlnt4f35RVDBt1ulKWEydvjSImL8wX8uKihiPEuTZDBrFKMloGtntZ-FTlr7nONWlLuf3wlBeU0vdtDukZQE_vYb8z5p-I4oLD7hnsCYzHRnyj8GtYHZwrmgC0fuWYw_6zuSdcF5Xvga3es8XPfLFFRyx2lU49Z7pUCWpYmLqtwZs479Lu0ZRBcKIDgydw43_r7mR0QdbtA5KSE2FWQ4Qe14wFySH4tIC17bCF9gfWBOSJNf8evw"
+        "url": "https://cdn4.telesco.pe/file/4c849b6c7e.mp4?token=WiCwg40j2KnEtbj4_a1egbKIv-c6r1CpwzMK67UuZlTDsa7h418Un2ksLWty6y8MJ7nrkLrQDLyeCNib5iwasKQdYS4EwKRAlQ73dS0QFOUG8teokh_bkIgZGpZ78JBk1S-A48rvBz56XAryHV5EC_CQ9S2e2Rz1Xi_fBQagKWAom3Bw5JGLn0X-zVm4PIYPW9M2zyqi1uwOKYV58ON8bfSOj-5_YOLPVUGqdYZX7OySjDbl4A4qFkK_6o_K1RW9S7YO8hHMfU5rldlY2-HMJOKvzBamuaV8Ums97_qHXvVmJ-amAd3_ZRD22BPE70S_kX7gUbsQoJ1v79PzpO529A"
       }
     ]
   },
   {
-    "url": "https://t.me/avenuegang1/13008",
-    "timestamp": "2026-12-02T12:09:19.935Z",
-    "text": "<html><head></head><body><div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">Рэпер Nardo Wick фармит ауру с помощью своего стреляющего чемодана-автомата MP5K<br><br>Фанаты заметили, что так он начал себя вести после того, как сменил аватарку профиля на Бэтмена<br><i><br></i><blockquote><i>Бро всерьёз решил стать Брюсом Уэйном</i></blockquote></div></body></html>",
+    "url": "https://t.me/vtrende_music/21984",
+    "timestamp": "2026-12-03T15:31:08.660Z",
+    "text": "<html><head></head><body><b>Минута философии на концерте Madk1d’а</b> <br><b><br></b></body></html>",
     "media": [
       {
-        "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/sps7vG39nXUdv1rkHEAKu1yj7CvcvCGPNu_y8lziQcoSpOMLSI73Wckpf_rVJemLHFeCI8gLaz_EiXJl6BBxDsvVhUwp9KjkavCZMnM5wfpSglNW2A-Y-_n_Tl2KVMbI7V4_a70VnAuEcY4XwoRVvLPVUVpDzBhk3Fu8ODtbZrZZySCjIuP_KXzklIRUNZpQo9N1QLndzuRHClFDx_hgx80T61DHGrw1C7s_pXQmEp8t69tqmmPEaxR06D1uO2ylvNg1dp9XF_jwCTxpXhy9JGN5-Lt0gP__opEbP1nkYOiiffHFGfb1f150z_3893hRCEHoxkua9tc-qGqmx9o5Ag.jpg"
-      },
-      {
-        "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/HP4fpLrmXUHQ3gdBcE05pUcCdEbV0iEWq-q8arEKNBg5Wbg6Mu8mBlbjT-a59vmp8t1n8oc50q3Nb6eb7eGjaXHTv8UEYry3Rho2hCE2fDUUPFw2O-p3RJN3Vpoks7PlbKFDz9pAqRQ0HTGuNH27NDrAl2ijxVseG6VzVd70Mhy-259Jsag0eWQjJ7kenEzQdkjqoNLDYEaqKkodlLTS3FXYCiexGYexvVif1MAqSbMN0wtRDcMg887lcEzJSzUMabWpqozCe8GXptAWtiJ1H6wS2M5PDcG2KFFcokR0XoBvpOoD2PTVmZrESoY06eEkLAsNcgO5sL7-_f_FTgrSsg.jpg"
-      },
-      {
-        "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/r0YU-oylCqgvN-5qtfXwijHXlZsOOR6X461RmRsA2FIMH7Rt_8NvU0GTah1d4rbiVcuXaMkPUPnQ0w2BhUggFMrFNtM-tkfH5VhglUTBjILTEWtH994SmT9d3EqyrSyKCAWVHPJE-FWo6XwpwssDlbuxarixesGEMk2dXd5eq9Rte-2CmeUY9M1hziTgqPs1CFCiKruA0fuTc9dhi3MFH1NeDZA3YVpNxgkERAZJWaNEWrpt7eMIZCtc4Ua1NrdGWJ18PIt0mlGpb-qkbjs43UgJ34BA_R_8xhHXvBxYp6VqPGAxmjzACkF1NiPs6j22JAzG5-KTaW-5DCQSkyMtZQ.jpg"
-      },
-      {
         "type": "video",
-        "url": "https://cdn4.telesco.pe/file/da15c2f6b0.mp4?token=H-14mFcWPQCaxQmErR-95BHpfaHzz8io1fNuiPftAHp--DNWJlsdWwHHKXana8iVpXmuZ-j7N7BgFhL9kgns61m7QnuBErGF3OPpGDCc1qWvvpGlULoy2rm8_hI6QE2CQkNRrNgW72KBL729Z2zKsABH-1VIOsJ9kaaF7IlgWly63Al6YuSo4FQmTqadiSEa81T94o_N_Q_cMNg6nYH3MFXPVZGf-WbIRwszgKWQ7Zps__gp_y_W8lbqfYSjQsyqlhqCboFKxR9JevQCmgiyFOZ4rg3Csk70qdEU48EfR2zreA9sAjfZa8mMvKUWmwKDiMee69BZRdr13lDf1gpdHA"
+        "url": "https://cdn4.telesco.pe/file/a3b819a6ac.mp4?token=JAmDrc4NzRaz8rBJ3PJcBC4ehBrXfp02sWkzCDJyPkxDCbPck7NQ_T3c11UtodVO184TTg896jmCC86gvuIJbJZstMB1ckz9tuMOLnjSp8uVOvhFN738_IhAhrwouOrft363dFoGOCkdJvVSwiMaFKWCGQaCtzFbuCwEuYLX-agUZuRfMbG53PvNpdcVOcRkpbM7H8IVSsTulce89efXWSwK3P27c0YN1SVUOIJUkcPoj80yBJncbygfq1-2DzjugKbNoeY4vVxz5gXom65rka4bRi96woCLurj-3g89h7FW2QfHpKeb7XFBlTDmH-XBS3oAB9_qG7CVkdl2dr84ng"
       }
     ]
   },
   {
-    "url": "https://t.me/avenuegang1/13006",
-    "timestamp": "2026-12-02T12:09:19.934Z",
-    "text": "<html><head></head><body><div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">На западе завирусилось видео российского солдата, который во время полета на парашюте слушает трек рэпера Che<br><br><blockquote><i>– «мы в России все подшаренные»</i> - написал один из фанатов</blockquote></div></body></html>",
+    "url": "https://t.me/vtrende_music/21977",
+    "timestamp": "2026-12-03T15:31:08.657Z",
+    "text": "<html><head></head><body><b>Scally Milano передает привет подписчикам и бывшей из привата стрип-клуба </b><br><b><br></b></body></html>",
     "media": [
       {
-        "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/kEgOjPlGtSuRMS7pqTDJNwdrPZh3cr-0bD2dZ7MIR4Ukr2CIKyBtNaKrVxS6nr2KYSZcfpy598yV0J9-dNbsMJws4n7EHxltIFZThyO-rBlJWwrKdweHa5wpHQ8Q4imRB6NBX_RhTeAL--MME3As9J3VU-MwuGW9NUyinL5B9K3kBbu7sLRVpr5CRzmm75pIakyGa4O5Rhcf5w5SxoNEZYwt2r8ITFvyJ9SW7nKVWthNHkDeW9Hj9jCLFnn3kveAVa36dg7jXtvOPkPpa0-rPrLlbXJve3fTSWf_LS5Z2BSPfxXGPtkEZTn7YbYF0gQp69ke2YEeAIi6mVUNH97y1Q.jpg"
-      },
+        "type": "video",
+        "url": "https://cdn4.telesco.pe/file/b86c908d60.mp4?token=aJpr1LfvLQYLex5bjHmEXpagtJN32YhY6tWCHIz9u1nEvVI0RbpdmmE0dLtXfqG7xhBUYFHOUQGR4FDtZbrwVBmqJElhTTC1eRXFXMYytuh8jP3fVH1M6IHOUednX_ZH9SxEJbj37C2hye6iJ4pFttmxIUcFU6VnLyOQqQ2GefgzV_R8KaOuxDHOV_ROtAxHOM9tLq0n5w1PrfdH84Ws1XjkK3cXwk7RYarNEPJqgC_O4bB8ka8eHeQEMAOMzxAEA2niwmnO6D2yP8Zp9_S-koh6QTBT_s0L3lspOJo71m5u9HmpsNyqR3uJyigl9gIRoOCQsDqSTinqOCxPGCKJ2A"
+      }
+    ]
+  },
+  {
+    "url": "https://t.me/vtrende_music/21976",
+    "timestamp": "2026-12-03T15:31:08.656Z",
+    "text": "<html><head></head><body>Новый трек<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94A5.png')\"><b>🔥</b></i><br></body></html>",
+    "media": [
       {
         "type": "video",
-        "url": "https://cdn4.telesco.pe/file/1638b9e5da.mp4?token=ibLne0CVxINHH7v06GHfIRmeimlRRhjl70p1KOqr6nvPfq7QBJAannBPpvHTqPYuntAtsR-_XlU46BEJKpfDczsoRhcc9FqgR31J-vlViuc5vvZxDVQmc9gHW7hOU73obPWzi6EUCH89RG3Gt7fNMqb2-Pt347JD6w-mH-OcQ2mA_OfvPZyuIM53rVyKZhrhYF4SJKJFcHViL94eJ82MrC6IEezolO8AX0gsiezq06kq7dE6lB14hJ4SEiMrFZjMpL5t07wySSkEqRAb8PkbCqSYzNCwF0Vrllb4Q1yffUlw0lWnR6SdT6JN5jNjJSQL5A12LirtEecehr1U13cZZg"
+        "url": "https://cdn4.telesco.pe/file/a591a4e82b.mp4?token=ouFi2Tlt5Slo4IFZc1JG-dU_Oy37X4Mdxt4O1tefwIqh97zpgdYmmRsMyn6jvQlEmjDax4i86qPp4nzMSxc1zJNO-omPbG1vBp-dE9TFBxIQWzgINm_xJ8EpykQ4trj8wf2uFTVyrBJ5sIRnVFm08uiJ7Mq39MoTbqIcxHc-SCnHw7eCV95DceGD9MxCTDQLmjCFx5TNsu-7h6ebTLkyCXFPQwr3lI7DmLbcSn6nupKcMZg1UibYKYGX99UfpkSyjweTVIdZSa8DjvXiBrVDPi0ssrRoyK5EeLUnfyxTiTcLGk7PImb8y6riRyxfqG17Y50XIh1O_sHWAGO8jh_HkA"
+      }
+    ]
+  },
+  {
+    "url": "https://t.me/vtrende_music/21974",
+    "timestamp": "2026-12-03T15:31:08.653Z",
+    "text": "<html><head></head><body><b>Big Baby Tape снова исполнил трек «Windows» на своем выступлении </b><br><br>Как думаете, мы дождемся дропа альбома «BANDANA II»?<br><b><br></b></body></html>",
+    "media": [
+      {
+        "type": "video",
+        "url": "https://cdn4.telesco.pe/file/2afd446d7a.mp4?token=bIigkQ0oM_y2pdh3Bz-kuus5XMjsegEXSWum0SgMoTMvqp3-DTK0jYPcdFXr1wfdlCmS8Yu-_GinV_4Xk4lD68tWGSnTCuEndwq4xE91qu2cR-XDDUEEUsy-NdA_pOJWVHsqVH1R8U_AjoYPktcgMDjWIBKOv3FTKLn_bSYxJrd8un4cZxTg8g7L6qvDCkN6Wj1Fx0aBAmsS1Vhi4Lx3ZY5qYZnbfK2IlrOOx5-MONBVA8KEt6ZpXn4KbGsfS4TUuq-ETYqdhYpk7Es7QKCTxU8mcioCR1TB5Jbw_mXFOFi1bBp52YY24cvGBo4fI-6EhNWPF5K3MdIiiubCJK3Eiw"
+      }
+    ]
+  },
+  {
+    "url": "https://t.me/vtrende_music/21970",
+    "timestamp": "2026-12-03T15:31:08.650Z",
+    "text": "<html><head></head><body><b>9mice снова оправдывается за прическу </b><br><b><br></b></body></html>",
+    "media": [
+      {
+        "type": "video",
+        "url": "https://cdn4.telesco.pe/file/8a3cde33c0.mp4?token=NbBjo4upWCEfeMo2MGChdxSFhBRDfHHyVNVaYwNq2P0Q-w7tQUtdsHPXiTLtE4bgPVqL4slbHYG-teDzcEektCFc7dPRbZsoLU1Jyu9IU7z2fhZNoXHRPhYLpFThrJhaG0FMLmoLz8y53sKtlqk8IyWmWJma1qvoflWLzG-BvemBVdFbZH8sk1ahEmLE-4o5dQSM2PMGQt76tMVgmLdlb30_ffI30vt3juPolt4tT2M8MWNf4WH9Vpxuq3jeXSK9NF-A8NV4UieQI1PstagSGuzCDnNQn2Amw0KD0WjOB7y67cn9KNtlfr4j-vvmuCiEBJ_3KXS2phHZLLdS4AH3Ow"
+      }
+    ]
+  },
+  {
+    "url": "https://t.me/vtrende_music/21969",
+    "timestamp": "2026-12-03T15:31:08.649Z",
+    "text": "<html><head></head><body><b>Scally Milano, Big Baby Tape - Snippet </b><br><br>Дроп на альбоме в пятницу <br><br></body></html>",
+    "media": [
+      {
+        "type": "video",
+        "url": "https://cdn4.telesco.pe/file/961261c1cb.mp4?token=Ju7bAExnnwBWQeK-3GM4kBsCihtYsMOtTVphTUrfnWxkoyivbXHbDDp5gC0osbdyAEDQy6DEaWwAd8n_sWfW-2PXHj4GP53jOP2_9nub2C-Mded_BAwpd0UEDLoJxzDC68rJRotEAQAK0aJ8orz7fwOxZSuiLg8-NCGQbfb6MdDgeT2bktrupwvBifT5HX_PJUB-xY4FmKPY_dKCrLx8QpgUCHkfC4H9NDYSX9i7x1PDW4AsfDmoCOcaRm3sLt2B4YgZGSLaNMPNJ8M8nneX7dhnfHh-aRN7kws5UYh-7XE77lzyD5avoFpcXstmVyZOFrhKT9-VOk6pg64t7sT6fg"
+      }
+    ]
+  },
+  {
+    "url": "https://t.me/vtrende_music/21968",
+    "timestamp": "2026-12-03T15:31:08.648Z",
+    "text": "<html><head></head><body><b>Scally Milano зовет играть в GTA 6</b><br><b><br></b></body></html>",
+    "media": [
+      {
+        "type": "video",
+        "url": "https://cdn4.telesco.pe/file/93e838085b.mp4?token=gaNHbEuh2G4JWItgDoUUYkonytrgFNrzfT8IY-ee-EeIRJByjyjIUGa7AFkxfywWka-jpS_Lhqq6fcZ22z_JG1Tx8FMitW-xOaXUQWZd-Ktd2zxkZk6u9jfJPw2UBhAhIJS2lNY-wiUXtEbI9-sXItvpCLkYkQH_-mh153SJCDhK9MIClaDzBvlOwxsXOaxCe2IJiRlsKFS0JqtQC4K32oNLboOsXec0jGm8vdV6n8XUylEFtm5oWxUZtxuLcVw-liTYIZHND7yhElu4u-KSmVHI8lazc_h7EqAGPhQINMDB5ziyNFsMSLpz0FkWgrAS22aibl8nfM6MMZAI4Ld4KQ"
       }
     ]
   },
   {
     "url": "https://t.me/vtrende_music/21967",
-    "timestamp": "2026-12-02T12:09:19.909Z",
+    "timestamp": "2026-12-03T15:31:08.647Z",
     "text": "<html><head></head><body><b>Kizaru поделился новым сниппетом </b><br><br><blockquote>Завтра в 12:00 по МСК <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F91BB.png')\"><b>👻</b></i><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA5B7F09F8FBB.png')\"><b>🥷🏻</b></i></blockquote><br><br></body></html>",
     "media": []
   },
   {
-    "url": "https://t.me/vtrende_music/21968",
-    "timestamp": "2026-12-02T12:09:19.909Z",
-    "text": "<html><head></head><body><b>Scally Milano зовет играть в GTA 6</b><br><b><br></b></body></html>",
-    "media": [
-      {
-        "type": "video",
-        "url": "https://cdn4.telesco.pe/file/93e838085b.mp4?token=nP7k58MOfHrrxw8XbTxRagLWYQOoAX-r-snxyuKuVlNid5OgdDv9wfoX6cCuArGIpd0Fk4Na_o3Yh5HFz0rnRHpBx0g-w_9C_AEfa4GE1u9uXi6cyToTe5l9SEt7HyAnN9VEaF2v4evP7GOCiqXLUV4S4LZEdcUBSXCTJ6hJ1eUOHO_9egFscse0jLzWPxFeS8gREqawr6J2AL5LJUEvNCmEocSl9c2TxGk7X-z-_cEHhtP37fU9gPoSDfdz8NBdgAbBxsdWdj7vwxnzBIIFxeeCgqlWJHCAAzJYsr9SY1cUfbKltZUhCJvVW5lJKOVKTqXd24ZU1NPKujtKpPb2zw"
-      }
-    ]
-  },
-  {
     "url": "https://t.me/vtrende_music/21966",
-    "timestamp": "2026-12-02T12:09:19.908Z",
+    "timestamp": "2026-12-03T15:31:08.645Z",
     "text": "<html><head></head><body><b>У Boulevard Depo есть дела поважнее GTA 6 </b><br><br>Снег сам себя не уберет <b><br><br></b></body></html>",
     "media": [
       {
         "type": "video",
-        "url": "https://cdn4.telesco.pe/file/cef1f46a19.mp4?token=HJ4luHjocRhvNkEX_vr4JXqcfRka47UCWLUQCdnmd2dCln_o9gg5lyc-hauxNn-8uGM6bLw-1X42vO5dvf_AHAz9TjYRooQrToKuqVVrp59kEB6ecqYGLCbaXuUWzmc8BlC6SI5rkqCUaNX_6wz6lcr6a7Z241JjI-vrRsaBnMVpquKD4mDli1bui20W0zM513Mz0UCEWiHwhxWDbj-ucfBCbX8-eUlfgcZPvq7Hc__-qfX3nXMdBK14UKl_xo9T23qzPZOAR3d2_FI9mJ8yOWe_OQcfIsjt07OyGgzSx8R4L3sCPbmzNLkJ1_p81uaCcWWH3vNoGb3fJvMjvTK9zA"
+        "url": "https://cdn4.telesco.pe/file/cef1f46a19.mp4?token=YuINULjoGEyelMY-sptbZ-J50CyP7DDdS8E50PuhremIZmd1crgxPXOYio2taqfscygb221YV2VlppyDZk_Fvy4Iasl1k2nIsd0gEhXdUW6XV8UwYv0aG3WqUzsOmwRT2XNf3FQWOfFska1RaJdbAIfB-pPVxaLPdAAJOJk-fFHS_DZ8bEH0CqFmqrU2f_kXeha8Yjofo89TFkNvaqwVEuqmToCd6G6ZP0AXn0GmleIquAzcZiu5VLjU3XUQt_L8ivLPZvzNfgLqvjLF1haGbwukFGqmZs3zQ8Y7A9VXvbmeBHdesmm7IqSy0lgcR3IwFqNbFg-4Ixk9XNahyg9kDA"
       }
     ]
   },
   {
-    "url": "https://t.me/vtrende_music/21961",
-    "timestamp": "2026-12-02T12:09:19.906Z",
-    "text": "<html><head></head><body><b>Heronwater поделился отрывком нового трека </b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29DA4.png')\"><b>❤️</b></i>️️️️️️ - качает<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA4A1.png')\"><b>🤡</b></i> - однообразно<br><br></body></html>",
+    "url": "https://t.me/avenuegang1/13008",
+    "timestamp": "2026-12-03T15:31:08.600Z",
+    "text": "<html><head></head><body><div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">Рэпер Nardo Wick фармит ауру с помощью своего стреляющего чемодана-автомата MP5K<br><br>Фанаты заметили, что так он начал себя вести после того, как сменил аватарку профиля на Бэтмена<br><i><br></i><blockquote><i>Бро всерьёз решил стать Брюсом Уэйном</i></blockquote></div></body></html>",
     "media": [
       {
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/f572v_aPtHBLOHcf94ZKV5Mbq2YnPZjKi-P3DT8hlKldiPR-F7qIaMzf3lRNVf67eWTijFNcfy1UUuw6JrIkFFqd4xLAaLg61534_6Q2l-Jfl87FItxORHVk97P_yk7ROu9sKeElIqBlmxAq2PUV37Ws_t5XVTUr8mN5X1yTt5gLFxrVEnFVqjJ2CBBHeQxh3iuZBkivBuwNYkaVmfb6QTHlweoxrwJlEejJEIewyB7CzEfw7QlN7RMVRNvAB3a0LCoidEVzEvC4kKYJPLQN7I1CyqQe3RCEj9uj9Wk7CW8KfDihoBRVlZJDSOcHjj1vWzdTboaIj0OPjrAvOe2OpQ.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/YhT7o8aeG5mtlV_Q1aLlsUGBy6gRve0Iuh4tnm0z3my5cV8gcEJehBdbdL89kp_ziciZqz-vlvBdZk4gHTsR54qFBjhy6EdNoRNR61Ron9cponEiAUKudtOMD2WaS59a0BJyo4Pke5-KXv-QTF8S-4QVa1Qel1XsCI70WntW08KB_POZ7Dl0WIMZlDj-jpCOb6kp-G2T4aTY-DjmH0Q5ILVON1txXLqjZEREkuVTjKwsOyXMlTkUobhTxFcE3GDKpeSVv7iAG0ctVXeQz1MOnpIK8itLUw6HWMZKlufrIs1QjFoanrlPMU9cY-MbwfhglXPyqUjhj09FitOqHJWcwA.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/aj7z3nDNFXsZvZS0NTrX5DIA1UOtaKATsoGzuiq6w2vUHkS7fMYhmOOE849z0aOjlU6xaGrm4c-zfQCSHrV5xiKiJQ_SuO5k9BKLw5-N2LiwDLieJmELnGqxCuJ9Hvm4yI5BG4QehplKXtuAysviJYH0FO2IKTid9xnoIKfY983cS2dJMwt5rWV2ELkn3Yw9FGx-fi-QWA4SIXTe2dAWfpiIFiqvseTFG6lIHp7zZMs4ZZWFiCaCV73Y6sLFjrSEM6CvRhJzYuiiKO3PrvWPXP1C9QUymaA44emQJHtPc2WO3Yig9I-_70edRHSsE5AnHwJek7P0s0af_Pkq4fIgEw.jpg"
+      },
+      {
         "type": "video",
-        "url": "https://cdn4.telesco.pe/file/ae2d88d8ff.mp4?token=dtwp0Nr4HRkU2nUJBUf4K4wdsxmeHp-_wdvfUCfH5B1ADJXVT3g6RSRLrE1-aZrAKfkjfYzvBbkcz3gBuMLYd-0QcUlsSKHkfOYyhmSCIGEnkKuJa_A8_tQHIj3mEMakz6zdLWftLaIZakK9ZqmvYOrKiyuz4f8UQOaeZXogcim6bgorsXYs9PMAiId2KPeMc14er4g703Qja9LAY_DVzPf0JWNrbobsl9fH2C5vLxiRbqxpWgASZxoisV0NlJt_56xl-iqn1edKmFjiJiVDzul4ufMEqcTRHEl3nvDzyavLi7U1okxZVskLMw5n9smFGWJTjix-NxZnyIhrjCC_-g"
+        "url": "https://cdn4.telesco.pe/file/da15c2f6b0.mp4?token=aSJzNQKfXttHHX55juzIVIcd-XH1ztlerns7yzrtQ9ypB8xnse4B6iw5FOBKmJCbahCa0156bXgW4IYHNGVAkPyAlBrwu7gNbzM-wy-3IUPXTe1VB85g2vfbKcKau5fg_LpHIIf1Y2gEB2OZ3SLIv3e2bbiVePHn4SZV6CPUhEDJfG717a80O5TI_kSpqaoHWJCxoDCGGj-bFOD2q8_0Dvvxkjo7sAQ3fYrChvLY_GWAVGUykRWg2sbSqqWVFIG2fM3SoKfxZ-Gr8oU-ZfDZ0ESx77S9q9fa5mmMPaWfD1BfdenSrzGLEu2-cyK-xwRq0K9ft6QU8g3kSGCDYJEVog"
       }
     ]
   },
   {
-    "url": "https://t.me/vtrende_music/21960",
-    "timestamp": "2026-12-02T12:09:19.904Z",
-    "text": "<html><head></head><body><b><tg-emoji emoji-id=\"5447213069107237859\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA9B6.png')\"><b>🩶</b></i></tg-emoji></b><b> Посмотрите, как проходил фестиваль MESSY MANIC SOUND. Такие андерграунд-концерты в Московской школе музыки организуют сами студенты</b><br><br>Здесь на одной сцене встретились ambient, glitch, braindance, hyperpop и hardcore punk. Студенты изучают эти жанры в процессе обучения и привносят собственное видение в треки. В школе учат творчеству и помогают войти в индустрию. Вы можете освоить продюсирование, сонграйтинг и исполнение, музыкальный бизнес, звукорежиссуру. Обучение курирует композитор и продюсер с лондонским образованием.<br><br>Хотите познакомиться со школой? 20 декабря в Universal University пройдёт<b> День открытых дверей</b>. <br>На нём презентуют бакалавриат «Современная музыка» Московской школы музыки. Приходите, чтобы задать вопросы преподавателям и узнать подробности у приемной комиссии.<br><br><tg-emoji emoji-id=\"5384143175172509832\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F95A1.png')\"><b>🕡</b></i></tg-emoji>20.12.2026 12:30<br><tg-emoji emoji-id=\"5384143175172509832\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F95A1.png')\"><b>🕡</b></i></tg-emoji>Москва, Артплей<br><br><tg-emoji emoji-id=\"5201888948091129713\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9497.png')\"><b>🔗</b></i></tg-emoji> </body></html>",
-    "media": []
-  },
-  {
-    "url": "https://t.me/vtrende_music/21956",
-    "timestamp": "2026-12-02T12:09:19.901Z",
-    "text": "<html><head></head><body><b>Bushido Zho и Ваня Дмитриенко дропают трек в эту пятницу </b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29DA4.png')\"><b>❤️</b></i> - классный коллаб <br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA4A1.png')\"><b>🤡</b></i> - клоунада <br><b><br></b></body></html>",
+    "url": "https://t.me/avenuegang1/13006",
+    "timestamp": "2026-12-03T15:31:08.599Z",
+    "text": "<html><head></head><body><div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">На западе завирусилось видео российского солдата, который во время полета на парашюте слушает трек рэпера Che<br><br><blockquote><i>– «мы в России все подшаренные»</i> - написал один из фанатов</blockquote></div></body></html>",
     "media": [
       {
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/Z0QrUwhTkWo5YTPESOzgz23z5OkoggR_gqbI9Tm9ZVt2kjrbXVWX1A4hFcq4hXItv7WqSx6UEf_-D1kjqC8NbwSjQRGLfV_Ku61iB_SVBja3ciEmjQUOa5lnOaxM8w0DJ6TuYZm0xZON_9tAqpH7EsEJIfP7duZba6eibC88ddudY8epMWdPrUswrF5bH74MHmhv9K54lV2IeA7O4abCfN34r1Tgvq8JPKxwdVZIv2jxo87AjZpm_eShYgTL637-sekKjGE3TBzc5IM7NVjqVv_JGWwfybwM3uvnMJKA8y1xcPO4qHjTUnh2BWE0DPXvvq54Bg0a4PxcjmblHgA2xw.jpg"
+      },
+      {
         "type": "video",
-        "url": "https://cdn4.telesco.pe/file/a70ba3e445.mp4?token=WcyAN7m2WvV35FaV4i7BhLZ3M2JHhCJyVMxPbaI4_Dx58CF8ED5dhFk9iiIuuhFO40s_ur100FRL3wIRmM8NHS_dfsQPH5yKRbh9FwviN5zSkopMT8_tRi9wgX84X1ok-JyQrIrS6Cc6lUXn5TWTFkR7tjV6iG-iZcmA23XzEdtZBKE1N_KVKou4_RFccLnJy5gVJoE-u29IBv4YNUgGdOChWuvYGtUSo2p_TeFk6nMR2xrxP3Q8OqOz4TdGFfGdDeZIgwJJfz7nKXOPSczop0uVsxYOhJmUeDiA0eu9Ex6RkZZO1gFW7XLaAMQIiH5dv7QEYYfU8zGv6XwYDm9cnIWOpGPPJgrUDPjvR3m_yJOfwRxPGsEpzEljmzYPM_ib305LxFaLPd8quvZ40nG9StDJNw4Nax8aoRuL-b8n-6oBPvwGr8dv3EhiyaKqNfG_gV9yGSa5ZYGah72x-eD3NdPOT5KFLz0rHzzCgVpF21iBWL2Mh-pu7emhKtuQ6RrzYc-exPxNBiFoTJJ4PSz4BcA7I0RbPUvvLPVvJS478EhQjqh_St8RHpk-3Wpaz8lMgpmY2V0l6NDEKTgkiX0IrwOxzwQ6jsb7EQRO3f6H6YGX2g2aDZYSErWvG97giqxzjDm64dEXG5M0_9VmmbDUMpm4EEasNpxSft6FvnJPxA8"
+        "url": "https://cdn4.telesco.pe/file/1638b9e5da.mp4?token=BgeiJL9pM60lB-L2JqRkUpHBUu3ZTOJQXfzbDoKrW7wUfWts8ZjoWmt-zMDe8BJJ2HXHd3Cw_e-G7-MfPucAubcZ2Ib7wzjRf99QlRRFA2u3wr7rXD-rIA87bGCg4ypOdEpUNt0SFqdjoSDXtExyisZ9YrK65z1hW6aLlAS-Vk9cexAxBw4X6vww9CCatJHcc7yLov7coDGQrTpq6cMTrz2JQsNPCTspV2YYqFn5jvzhyYrSIRpXA6DEUI9Ik3Z4OPLnC3vooaRDQ9COAUH9xM58AS4DDrWSnZBtdBhsCLvKVRXyqZMqMwGEYJCdqTPIx8_JyXOphNrCdStJGjGDog"
       }
     ]
   },
   {
-    "url": "https://t.me/vtrende_music/21955",
-    "timestamp": "2026-12-02T12:09:19.899Z",
-    "text": "<html><head></head><body><b>Macan готовит альбом сразу после службы в армии </b><br><br><blockquote>Terminal C <br>18.12 на “I AM 2”</blockquote><br><br></body></html>",
+    "url": "https://t.me/vtrende_music/21983",
+    "timestamp": "2026-12-03T13:35:24+00:00",
+    "text": "<html><head></head><body><b>Влад А4 зовет 9mice погулять в Лос-Анджелесе </b><br><br><b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29DA4.png')\"><b>❤️</b></i></b>- ждем коллаб<br><br><b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA4A1.png')\"><b>🤡</b></i></b>- не надо, Майс <br><br></body></html>",
     "media": [
       {
-        "type": "video",
-        "url": "https://cdn4.telesco.pe/file/fb49b8e529.mp4?token=NFIxZbtSua9s1sGuY5TasP4op3qREdKrmZ_JzrDOAxX9IVYjaIuZ2tD2XkxmF5PKj_JEgCcnriIxnAdq2eBB-U41-BFH_rfIlhV_bgWK_ulypl5mHmqn36qhkIvNYE69GEMtut4PpsUOwTlWy5J4gZAJ4a2aBu44qoBpq52Zbfw_fGy8LjqmNqd4u9HOlDZXahyH_Z0FBL3TXk5LO0ReyNC-9rB_ekjnY5Sl4QB2aibmSrva46yvdPUSuH_tDTeO5-Q1d9t7qAriz2VCoLvPl7bLzlgoz8Ug-EeiUnYxsUz_jFh-_5Igae5TeXHFNO6cX0FZUQbKCKlbEZd6aatgxJvtDchEo2svyp2sHAaVNR9oCPu8jadYNuw2qR7Q4XAId0aNaTrwSxQT5JKoXJ_Y4GlrlB5uGkK2gwxHns5_7dWWwKbHb6XfigKvMqaElHkiYu6s9Uux5tm6tB3MqYVYLq-QriZNcjkU2CIXNYybdiyGAk7bOJFs52xDy9CpBxfyNXHSIhHsyQpBLgDXM4icKyKQ6Dje62vUQAtjLjEk7GL7dzRhPK-5IOMOEIl5s7rUYvt195YuAE9jXoDbpKrImjH-yYbs0y9DqZzT2Da46_IiZ8dAKsDvyy27hUar-zNYB7_Q3HOlNLh-GlPWp5XHgbK-BttORqh_ZTJtd6fGQqo"
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/EuJ0qbFb_GBItbHKE1HXKvfZf6lcQn5RsTbsvJRpM5ddj-y05l11px7bF2nO28aBNvkwLBfID5sv8glDcYKU-Y_juj2tzhodBgVKN-yxEULW1F38qSjI16pjjqdoUMSLirNyvLU1pL5yfvkpXsWnZEcnn5HvBZF-VwrfaLIx3vQFE55Sw3dyOCLcUraEE9nABCkJMSzoLdn4HqYOrFqOtlbmopupoZYZSAEpcjVa9et1MI-4LkSrNXemS4l1tsrTHPaSfrE1hRNmcqlhz6a-TPEsL4hNDE0_a_TZXQVGy_Uayk6RSUS1dPuf5HmoWB1_DKXV865FsPsWWJWyYhUZMQ.jpg"
       }
     ]
   },
   {
-    "url": "https://t.me/vtrende_music/21952",
-    "timestamp": "2026-12-02T12:09:19.895Z",
-    "text": "<html><head></head><body><b>Yasmi, Элджей - Snippet </b><br><br>Дроп на альбоме 4 числа<br><br></body></html>",
+    "url": "https://t.me/vtrende_music/21978",
+    "timestamp": "2026-12-03T13:05:33+00:00",
+    "text": "<html><head></head><body><div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><b>Chief Keef запустил свою площадку по продаже вещей</b> и выгрузил туда свои сертификации, ювелирку, одежду из клипов и даже машины <br><b><br></b></div></body></html>",
     "media": [
       {
-        "type": "video",
-        "url": "https://cdn4.telesco.pe/file/9881250b04.mp4?token=KSdYk-92VytTUCTOYqdlfqKIAbnAx5OEMruMXWPLCH69fgPp9DETWTfpVZMhx9O_HbFIMP_nxhUPzGAiNnabI0_K3htiRp7zWne1oyY5KpROMC5UREdc9cmVdzf2qaI6tCQcbwA8ZThLmf0ZXI1r72OPFPlsyqPtHUoNKvCFyFI4fu3Nw5qiznNylEAFr-gh4ZYPrN2faa47HeS_Ge4UU_rvCoY1kV0MujaC5mdPXTZ5QfqEeIttzXE4FfG9zast3W7XtU3SB2Fwwyy7ft462V-17vWtfRhl5M8jQTTu75ZVNvASRzBV4CPqoxixVxXqfgcs0M3uG1Sd2mDs9qAhNgGb8zWOvtknTgCVkTP5IhdF6oMy6DB9hKRIazgx0kVs4CywqoXT-sqr_U1THYMnrGuJTDY12QcHDWKnoEVA-DkGkEixE8mrz-9t_YyYIs7Q54qwkoNzbaGQJMR7cu7XpSmj7wW_PE0gB0oO6CdMbZuVKfjdutkPhDbxUIXhCKEwGuSIAR60E_aU_49y5ryjI95lhNcyL_z2jvXiU5AQf7L3bH-5_N1C3tlVJcLVihmaTkxf7NZAFTLym_ztPwJ7hU-QfsudeUPOJLsNiQXa65UG1U7gj07maKIHNOFnQNLjOB5BmBIbcrobcWXmK0baW2gkyhpSwDDm4HNtAhaUG4c"
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/ldgpDYO7HM3lHayz93_aj-YiWZcaE4dSTQV30T3vYT29ZOTO8ezP9H3a5hTgm7SUrPQZw7nPJ7V10zZSrFZpWbLjC4SEJUKIEeR2weJGvUP6ILlsiBBtWvM7ZP3jw0KOqW3Js5Si4Ltk3GpbwcmyWGX4AeNsVAqrqYTU4aIGkOJDzra_FZjGUtE0SokGDn8pgODev-wh-yNJDTtIA1BRcsOUxspt87xWuxEz2JK1ZuFnm_6JGq2gFN9VJ59KYfs-2OY5lq1aKapHxvuE7KVFU2loEDvq2drLkQUh0G5wMuWFX_Mmnng4EMs8csmTKPzskgZNUy_9VOrnGD-6wCPBGA.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/HtJ59Lnlz_utmXFX7PWAlMNcFhcChf_76yOnA_ohEV6Uytc0nBYrTnWjg963CqMHB4yaSXSZ-Fyrn7-0S1vPnv1-fDlL12JGoayytpvs2LASGGhstJTpB21gTXzCZhe2vDemF7DMiTfOLuSfgKBMAcw1o-sJJgvr3Ltv8ToYoIsUwQL_3pPgFJEXkXUMT1ACK76phyTnEPBGv-kkDgq9R9GRL_m6xFLmcZ5v3d7Ta1GS_tLiOFR5ck2hH7XE0eWLD9EX6V6YYvLYkyTGrB_gx8gK1ehwW0iyK2WgwFpj4vVrg4cNXcgr51cOn-OeYxMBLBpAYLGyAEoOGLTCoZITwg.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/oiQrU4-5_hKUo_0UFsGTzSEcjlyKQofFbmtswz-WeoBKXKNmsJ-y8yZpiuWXLMFmwwzB4ZFeudZH0Ugw1PaVP46ApLSUZHlCWlhF2Nn0NGVBFtpbC1k210I43jZhOeDxSKJkK_ghDY42aQbTHLWLMTsVHR7aaWSMTtlqs4XAjhET_eu-bSS5d56sywXAXN_3H284fBmwsGPrRZ8WBEusY29PURFW8QBjW4D31bijVX2p72eI5ISNd4T3JP3-IoB8FVVpUvv-21Dd0Yc__pbWIFTTX_t26Gno-Fm0NpjLxHE1igZ1rBpQf7aRGkKBl-67PMLClYEG937LVkv5NqmvOg.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/oRTxif8eslNoOcAS22LDC5FTV01xKh2LVJ59ie34JM6qC8XjBe_JEqIlgx0yhv72xTT77xh3nu1TfiiwplGTsGefW8cG40AXAGn7_voVuZmbXEl-ITrhwdRy58GlCroHJlsrbFdWz6IBnd7LQsif8RkiqJKHqctpXhvb2RkgO0J4AC1MyOrckQ88f9apQbER1UwbDy-hGSpRmBfEhsBtodUwjSvrGM9LaBZUh0mzvww4YL0B4PqiDLxVPJ0afg8-LYZHPURzIAXnRJXM4YwL_mSWaSww1Psf2qSpMf19xBXFF7ePamr40eOh991SGSSpODotNqJgX6mfw5U51-N_wQ.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/iEX2TE6_hG6YCtu2tLaZeME2eQfVLdYhI-Ts1I_ozIXWDONl8zd69bEbd58SxndzCtF4NXZg_2YLVqo1ij_28TbnxwP9tbTzZN--BLc4tZfj192zeMTFo63ly3N1dV_foQX6tv7kJDAw8gN5Hh1AEPjmO_HvmCytRTkOmxISMRgUUUnaCfhkL8L5LjDuuA3RNQDZgvjFAE0S3E5q07L97Ytet2lmFeEo23SwVkDPbpqLqXZRrS_QhyZqLcjXKp0jlZWhpl3XD9wpM3j_5GQOtWc7Gm1O0Wsr_HzCYfEKv1nS3DbIuICzrWs-9RjWDYzqfI0SFH_wXWZxYdogGZFb8w.jpg"
       }
     ]
   },
   {
-    "url": "https://t.me/vtrende_music/21950",
-    "timestamp": "2026-12-02T12:09:19.892Z",
-    "text": "<html><head></head><body><b>Lil Krystalll - Snippet</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29DA4.png')\"><b>❤️</b></i> - стиль<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA4A1.png')\"><b>🤡</b></i> - скип<br><br></body></html>",
+    "url": "https://t.me/avenuegang1/13017",
+    "timestamp": "2026-12-03T10:49:00+00:00",
+    "text": "<html><head></head><body><div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">Chief Keef выставил личные вещи на аукцион<br><br>Всего представлено 39 лотов, среди которых:<br><br><blockquote>Цепь ALMIGHTY - от $400 000<br><br>Lamborghini Urus - от $200 000<br><br>Tesla Cybertruck - от $100 000<br><br>Платиновые награды за Love Sosa, Faneto и I Don’t Like<br><br>Игровые автоматы и вещи, в которых он появлялся в клипах</blockquote><br><br>Аукцион продлится до 21 декабря, успевайте сделать ставку!</div></body></html>",
     "media": [
       {
-        "type": "video",
-        "url": "https://cdn4.telesco.pe/file/6233a10340.mp4?token=WryR963ubTWlAwy9JzP0hdnpIqCjmKITsaBDsFJGQTS8lcTOR9IarPvIU4p0ZDWp41DSxrzZqqXy08Q0zGQ6enNroFnBefdQCzdj_u4Kn7AaMVjtyqZXCwletcXEzE5FlgGClNnsW_KbMY9D1nq22F50-tY05kTZFdUQ-WFFYDqmOrMrnL2_INb0YZtl8QDtc55coeQi8PZ1np9xgKECnXGQJ9GNfE1mUkZjmXaUfXojqQgHtmOQUZWDXhykElonYjFLKWq4idzyZS3WVbANLmZCD7n4KbnX0ndW63ZCH3eHmRkPU6GTWmBy7w_6GT6F-Ja_-CraTA1RQJNfbmuFTw"
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/AEEo97JskCrr84q09VRZhTJEG6QNrHX5l8H5tq-MVW8y-Mqw2IB69l0bQgyLdGXatKoHTMCXTikXZAyaf5a-XQ_3kzm_iHnVm_9105R-UowTq2zV1yOQbiU6jVwv24remzmbVT_dOAaBpgpRe0_NG5TA0kUqi0Ggappftf8jTbtcCEdcyCBHaBnlmAjJfHzcnBUqNtZkRCObS-6E0kuXsbUmY1qsM0KA8AXO0JAv2zfqvuEIjdHsZzEnEwL-r1l0736KNzWCtrPOvc6sB_peCmhrRa1v7wyyf5rcgSY7eTzQ8vfs2ocasG4SH-G8juLQ2EScew5J4eQ1xPZI6PCKfw.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/lkeXG-FQta7kM-aXlG7cm_mxEXkJki6jd5KzzkA7tCnb0Wynz5xEQDkpkwnObVZSTZvYiBKMXxyV6g7ty5ZmWanF-WiSs6PrUoz9VIROx3wSkIF1LSKxXMu9RoX8n9sXAvHEJEXCKN4vDlqtWBuDsUQZE0poQpPZZpxs64c-SB7uF3AJbu5-CaBEDP1NNOS84LT42sK5_Iotu6nv7OBxHTxoBXXjlwZrZlidjwU3tgzu3Jw5J2DqCxyIhy9ZKDciNQhlb_hJr71OS4uQyQsS1ZeCzWqZT78M4kNSoOXgr3JCowy1GKXTF_Nzjiq9PBVYfFKBVYvZmxsQ5WgsV8zdHw.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/eFRkmEfMN6NU4vif0IuTW6jTJtpGN2GvdgmiZYklPW9YvdjIfKdip0CCYK6petDdrb4orH_idE0DU8gsX6I7Hb_rXHSW_ZmYoXr2YBZoFAuAxjmJWTNSjU_8GXyE2jIm2zE2Kuwr5ovfpJ8tPX4mtWfhA4rV_qsWL8u6ifMchrEbR18mARCWaclxrxUN7JwDsF0YYxTVsnH7XE2hMB-qEtvwgAvKe9SvbUeU65QJL1tDrpDZ7Ew0nwsSSuhHarsO2IfLAFLQAZFbFqjQsafhLKSjIP7WUkwTK_QVAdgkITli66Ro_nYzfwrOrRgF8eiddNbRKuYhi8SBnQjBrC4jwg.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/ruPyfad28nrjE-sgLgco-aahQsBIV0-34LWulYZGLYNMxmQchRTNae5wYeQhuBdWIJrjwrkyEbGb3znuKCLwOWqwJNFJ7pA5tc0LcC-g9Xy1ZLjXHwXEUZxGb5nnK1l7i4ZDQ6YkQeciAceGApEudF1kXiJE1nRukzoi_VveOSGtl01q6oNaog0LlUbW7QqaxMZb19tcYutWAKs8W6jnmV5OgWEOCBwA1emK-0oHmUgYNDzZKAzqqu2ZRqzafm-1YTnlobqjqN5MT5_qriyETr4W0TBVxSlfAm0gS0M2U-JhuSuiZeWG4nUOh4xqVbt5IMWVSJUk0kcw-t2L5md-DA.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/JCwANE6Ul-R4rOK8M3oRbq8Z5fby1A8i4oR2nwxlqcG5FAdl6cGbkT2YGou7x-k06ZOkPVoTI3nfRzmH_6H9P-kY7TyQpoSdDCRUbZPcBO1JxmIRi75UXAX7eRNPOKZlfN0g_gHJ5ZGOcZCTsQCkdxiQlK0Z1przdsSlYOdtE-Mi8L-yH3Ep2d7asdE0-nmPht6rnzXmqmTdHwBHNCOx4hoGWz6CNhmnxaGf_DsEBQPyPQDVfeZMA6zKzg9v1XqJJ9satYilSxhAH2MXJCGxfI6R6nu-6LkxFpkDDZtsQr_EnmsWBeU33_eqoHKJoCMSOQAseMrojWEoe5mW9sMsRA.jpg"
       }
     ]
   },
   {
-    "url": "https://t.me/vtrende_music/21949",
-    "timestamp": "2026-12-02T12:09:19.891Z",
-    "text": "<html><head></head><body><b>Полиция забрала Scally Milano </b><br><br>Причиной могло стать распитие в общественном месте <br><b><br></b></body></html>",
+    "url": "https://t.me/vtrende_music/21975",
+    "timestamp": "2026-12-03T10:20:50+00:00",
+    "text": "<html><head></head><body><b>ДРОПЫ ЭТОЙ ПЯТНИЦЫ </b><b><tg-emoji emoji-id=\"5224607267797606837\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29884.png')\"><b>☄️</b></i></tg-emoji></b><b><br></b><br><blockquote>Синглы:<br><br>1) Kizaru — То одно, то другое<br>2) Heronwater — Забыл своё имя<br>3) Ваня Дмитриенко &amp; Bushido Zho — Трилогия<br>4) Feduk — Навсегда зима<br>5) Newlightchild — SIGNAL<br>6) Дора &amp; Андрей Катиков — Просто люди<br>7) Anikv &amp; Сюзанна — Первый снег<br>8) Bumble Beezy — STFU 2<br>9) Buster — W<br><br>Альбомы:<br><br>1) Scally Milano — Эмоции<br>2) Yasmi — OR WHAT<br>3) Yungway — UNDERRATED</blockquote><br><br></body></html>",
     "media": [
       {
-        "type": "video",
-        "url": "https://cdn4.telesco.pe/file/2b18a2902f.mp4?token=LN0hOPZ6kw5iu4MxWWMmvwebchzSq77AHt8Zzg38QxP8MR8Uo62tWDzngSwwlBljSPG7JdHHdvCSEenGBemuIDZ560ZZpXHM7uenTKZpjQJUHl3e3uQAqPbKidk9dC3d2BhSvR5LYc_PH6oOPFLAfOEXk-WijivDP9kwDmXOalw0upLNaztxBZMRQF4U6Q0J9j3PYCodI3mbSyNx6XX0tu-SKc_mnJmYWelpT52MQ_u4VjRp0q2J16MhoD0AaJ64R-g0sTWpgvQK8bB0L6AOdry-ktnJVS6sKJiRfnoK98lfGafg2Zee5XA7wp9nowmtS0qP9Fo9CLE3ZMwy7DUeMw"
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/QxblbkpUs7_YWpemq7Hz6r7axYCDoNTfChu_TYU3o7Du6fxAI6aTFVbdEUxfd6IyE0CNg5aLQ6r-Ev7xvMf2Rt4c7mMuElmhT-XPLjqmMHFSOkFlfnMm7uLBR0pRBxFuPmR9RMT5cbluDs5lXw5f22HoIXYOQvLp1_aiMb2xnmkKTf4jVEyHg4r5SZa7oD-ypzHDZpsOdse8imLVSS9nVEiFHdYg7ovYqcOJq_8z9FnHc7pARBSCNJE5wCD57FJDuQcaQ9NgZs-gaqH4vJZew1M-3sIf5AlDElHHiHIqh32580qvCPC3BfRe7u9YSMh3s9MzCttlDf2xIuDzvr5jOw.jpg"
       }
     ]
   },
   {
-    "url": "https://t.me/vtrende_music/21947",
-    "timestamp": "2026-12-02T12:09:19.886Z",
-    "text": "<html><head></head><body><b>Скриптонит не смог разобрать свой же текст </b><br><br></body></html>",
+    "url": "https://t.me/vtrende_music/21973",
+    "timestamp": "2026-12-03T08:55:49+00:00",
+    "text": "<html><head></head><body>Lil Krystalll достучался до Игоря Синяка  ВТРЕНДЕ</body></html>",
     "media": [
       {
-        "type": "video",
-        "url": "https://cdn4.telesco.pe/file/8d9706bd89.mp4?token=l4VzWvBI8QbH2DbV_CH6xo35-AXA3uKl7hV2zz169bgOwVL5ld0JK5_RVaG2oZZTFzOYwwoJJrYeWSpBIF5umjWnv_hiKmBTMPI2yRvaC5k-KAi3uMGUs8wkAyoXNIAdB2NGrXJIECTd46CYIhTuDIEct2URN7rZ8rIirs83abdw9JIFHMwlsp8Jvb64ltRl95plFZSN5vjCu19iO1LpZFcrmoPnf3zDdajfoM9xgbuGavqMubHE8E08If0sl3UhiGiy6qbLwG6OXe65tYSbAiNXxc_sE-oRnnFGRdf1lzqYAtugbxQj23O0PynZe7ft472ZfAsu-tnjmAMdrCNr1Th5zAllSnjvqUCAvWrCQuLu8jja7D9X_Pq5G52XDa8kK2HSqmKc2B2FdJXvlXB4Eg7E9Y2r3UpO5wfXUs2eTh_u4G2jZU8arlR_dNR7q-01HuwoMj4pVaKoGjzfZjaJWS68nymwqICzxODPcFBsJIkUivn8A7FTqkECpT6PyS-Kz93kA69tE6njZweUbUxuwI2CFnZ2YfeMwyd5TTemCsLQd7KAEZRtCdXXdAEaxLKYMCvKLAyy7sXDHDSymHEUNm0IeWpksWmaL77PZBAWzUTcqOtOwvY8gAp23uuw45eoTlWWNtPDAKyJV8x4AP-hqrLPGpsi7nQfMXp1toriG4A"
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/OKz6XzQJrEsi5BopSsUJ8nsi6DJKcC0IxZlRoewCmBx80d3IukRXsszoxAnaQNjoJs2Alk0IJUXjsk5spIbB_II0nlYD7Mle-wgvqkrA0wIUb8GAPqvfIiGihDUSkQKzB-gjBfXW5UA0hI5068rpLSxMKUrviYMpMCIpLZRfvyujpKSDQJslmI23Zu9GTILbQjevW1MwNghqcjG7HtzrPwFGOB-yq_iY8hANhO9CPBEzGBYhVtM1PVTx-t4z2AsCNZHU_Ym9_ezkGFwg3xnsFB0MaMQRR10SUxvaEudaATERFVMcCzlYPrE_xRR2RZV3z50XMsHlcPCeWbDndUC_uA.jpg"
+      }
+    ]
+  },
+  {
+    "url": "https://t.me/avenuegang1/13015",
+    "timestamp": "2026-12-03T07:10:17+00:00",
+    "text": "<html><head></head><body><div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E298AA.png')\"><b>☪️</b></i> TAY-K ПРИНЯЛ ИСЛАМ В ТЮРЬМЕ</b><br><br>Многие считают, что  сделал это ради защиты со стороны мусульманской общины и доступа к халяльному питанию, которое считают более качественным</div></body></html>",
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/I7U0SdPv2XmpBu-YBQ_OGA_ZgDrdWgDguPFMbbIDwH_NjJqK7_Sn-0Buvs-lTYkXimpapNzE54obwSzbBXtmYQhRBjSWZ3QHCTzzy0jFFoFIkczUpUFWrFLMIM5CPK8SiLI-1eg58D5FXHvxYwqq4iNBgokwNyic6gmvhlb4_N1GGc7Ex2RyG5UIjUQTHBn5nIfljyedd_T5xDWkoAazJkhHH1w3dVNxmLg3azEmVA7VhqLHK0t_hrRpv-YxP4Qf3EGm6CbcbtQHJQNK8aGYLw-8kXNVPM4mvhy5gSe6_exXwUj0wLkcMMT2YGARzqFZtRvV16QVOINTWTzJvXfrfg.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/XrTqRQt6Q0xsNIQ4kUpwrzFkSprayQHrNPFga1Ae-EbOk1hRGBNsfC137nnn9TvRHrZJ78ZMraQqApH-AWxw_YUVbpSfulsoVWBxJOvFogaGvlOHaPaYKNW2GFNakNE5i-A_swFMfAgeHGNGHy2_ZRQnrtE94GwrRJNW_09ZH66vrAkIjlS-j80tga4Fcd30_WK-MXmay1n96Pr9DaPEXUVkftpZeyqRtvJsTs2-ysRIlF4Vyw7egd9HslS5qYOU17VDFSMLDl38isw6G9JeIrzZanvylQOf5XmgZo_TAlV_j-w6kncAhUY1Y0Xo8JZ2Lg1USEocOhFFF-wlIdlY1Q.jpg"
+      }
+    ]
+  },
+  {
+    "url": "https://t.me/vtrende_music/21972",
+    "timestamp": "2026-12-02T16:43:47+00:00",
+    "text": "<html><head></head><body><b>SCALLY MILANO</b> <b>АНОНСИРОВАЛ ТРЕКЛИСТ АЛЬБОМА</b><br><br>Уже в эту пятницу Скали выпускает долгожданный альбом «Эмоции»: 16 треков с фитами от <b>Big Baby Tape</b>, <b>Полки</b>, <b>madk1d</b>, <b>6100</b>, <b>cardinparis</b>, <b>uglystephan</b>, <b>3g0th2002 </b>и <b>dexey!</b><br><br></body></html>",
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/OthwJHypeqlP3xztBmki-0XSE13ktGJpwGDj9B4O7HFGMk7MMnStwdn8RR4jNkn3yOR4M9ycjVGyre45HLC_wOwqRlvzvxA7VUdnloPE9sLXDrn9HzLMgEJj710-4kuyEmkvagRejfm8g01FNZLwZvxDQJUSNP_wcmFXf40w3PTqnV461Bm13iwXZo6T2JY3EYH_RxOrXTxrA8cLPqszVdNzxc0OJia3bq1zMbDeSA9tUDmitYS5Q7VUs9iZ7jUqWJhM8CPK4hjMqquXP9qti67IiihImoAeTvRb_Q3eIMNBn3MYQrIIDmw6cl80bh6vbaLjp9WYFoRaKtCEVnb73A.jpg"
+      }
+    ]
+  },
+  {
+    "url": "https://t.me/vtrende_music/21971",
+    "timestamp": "2026-12-02T14:15:01+00:00",
+    "text": "<html><head></head><body>Kizaru поделился новым сниппетом   Завтра в 12:00 по МСК <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F91BB.png')\"><b>👻</b></i><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA5B7F09F8FBB.png')\"><b>🥷🏻</b></i>  ВТРЕНДЕ</body></html>",
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/OgmbL1Ji2GaJWJpuyK6QVVbpvPztwSToE0SmtEjaHVog6Pi3w2ccTdh8PAXId9kIYz2aL1zZVqA1FwtYW18EMvOF3TPJEhk0WN4Kp8SpBuLJGAfg5JKC201qTDk-l-9xIxlKhFw2lmZD-620rliNcN4of_VVneZsqC-T46-ZFjPlkyNd5W42ylckn63fA3NL_6yNZbJDn1V98pUKoA-yizsdbTSySKx0nnDH_yd62AaPD99UZ3tHYyxIhL0_s_F6PROaew0qLgZgHa3a0ZPU-YDUqSllKmx1fogO3a7R-aOSMMtwGQ2ikmKAoHSNRS-dz3yBt51qi2-5sAp0WWRCXA.jpg"
+      }
+    ]
+  },
+  {
+    "url": "https://t.me/avenuegang1/13012",
+    "timestamp": "2026-12-02T12:15:37+00:00",
+    "text": "<html><head></head><body><div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">Nettspend поделился фотками и представил свой новый образ<br><br><blockquote>Бро выглядит так, будто принимает участие в реалити-шоу «Пацанки» <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F98AD.png')\"><b>😭</b></i></blockquote></div></body></html>",
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/pmthtdzLP4R_oLR4epbB5_URb7TetU-Ap8LTbt0O1K8Im6_fMcJoSDnCTwiDPdgRtSTkKPYyhBZepmHBfNwrqlwFZS1LqjiUun10GmI0CJ_d3K9spcFo54a7AebOAdW7ra_FWChKcMm7TO30LA7wLkKnpBTxYCaTg1KtfqtHQvPh8MLVhvoAOQEXpQ91ICfZ4mVsA8nK4OAs29KbAS24Y1imJI5xWPB_g-RjSgVg3eQJEdCweH6C3cYJUDqIW3aM8cwW-SyZyC7LzuyRn-kFhstqcCs5FdGjb1E3TKsQv8nTwEEpwL8PyEWY7FvSkEojaZ8nklZUDJofGUJWhMwg3g.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/piu0hdnrZLU65qH2NIPMVNyAh0WDOheqAHQRSebzkllOf37KKWdWhJGlBd0h1DXck0JU0_e-SvpKhcpfFGkdxaKieDU5Xw16sjQycTK1DbGsiIj4Ink-M18S4Pil6SaHViYpUtgOYDwRDbAgtU7J27voJz1XL2YOs8ucvVUixAoe_qyoj25jvmO0Nbb7u2az1_PwcMU3VQyYNd84RGTkT3IJ9d-ntN1N0oGA4u1kdXXKxhDDTa4CRCulwKXeUStwW8tN8KY0A7gEwANEx3XS5oLws1UoMi5LvSKZvQEPujvSt1vW5gfhv5QTsGxS7GAMWp8Zie9VYVOeOiBYWPMRHw.jpg"
+      },
+      {
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/UaC2Nfk_DSTM1wKJ9CbgO065lrQtPhsHxUckB5_9rzwkVvqB-IVYNGbJgHHjyrOdaVhHNOZvJo0QHtphcKMPGl7q4e32e57ImOPDoSVysNWgefn86ilK8CsLwXx9Tv74q0NuplsywMhq-MRIWk1WlGnDUQgHac5aRHSbUdDea2XtT_q59eeGgzOJafcRI9sOE0QSucXlr-MZwk69dtE-rKWEbLHWHchP85mbtGaX2JDhu0zk6r6k7YjZ9DCoHqgISd17bqwOBbh463pakB6QV6hMjpGNvRK_rsfBdfb0id7isgd-wWB8AHhTZFeJMs72a_hs9_oBucjFhEphqxhNhQ.jpg"
       }
     ]
   },
@@ -245,30 +371,19 @@
     "media": [
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/RYOtQRPZ0WA_KwCVf9Ar2rv2vMZc_xoOG57GPebo6xlwe1vEFUI1yiJzbpQo3mp___TQxvgxHqQBiqi6qJJAHo47ZmJrB1JsazvRa5HQPa_k20ZYOH96Vr31r5lAaUJ5VmWxLzYRfjl-TMcDTF0a2WiUrlpX2APIIxF8KDbfBb9Cwn_eSGgszzRKYZHvQxQox_kjbOhHV_Qnfs14tY5EXBkJIK1nUVh5w6EZa1tIUTM2hUacgLwyzq3VVEsGYrt_F7erBvBRu96WbWjQBDn737bkJ8AO97kUpoUXgT9B4hYM1s3P7DU6xZfLBIoaSyYIBhtLr5oMSVG1oSgsj1gdYg.jpg"
+        "url": "https://cdn4.telesco.pe/file/ryGDEhulkgg7H8zrdkzr-EymafqHfhCmPLyjLEYmoOUDo-FontYLHwArvTt4-fQyzcBtSOYJMmijlQu0AAjKBCrtZctP2FY-8Y9VWvxQKnrnRYBTET0BWQ-9eh5hbzj6PoTBE7eJcNNczLBeMksH1KWJBV4bC5qVtBTuQkTW3tU0Kfd3TR7_-1PqMpkINDkOsyFaszQUJ0kwG5021cdgKAtDgMKoWoyh15G-dNP6hySlmkf_AksnrgV1kj2eqAimewGNUPRZJ8WNvz5tEQxQlHTR1n1yj_mgRT6_sxAc8gRiTCKI5imlsYPFg9C1uWn5xuAidCK5Py40qZU1lV_sjg.jpg"
       },
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/J2A7JzIesKf25QnZ6DDWQVdYY1jiwuLySspL937bBKbFgBBK4vcy6nIeX9sy1EdaLKOIVNAwcIp-C3iAno0o9NWaAuNdzlBndgrkIU6OqZZjzbz_g1ZAVLBIqYSU49DVRhkZBFee57ONWHWTSeAOKQ5c5xU7BHvdnbxpehPff_4ux5fQYbAPRji2pCzIMjUOrzuGZAkbvkzxmWUATo2UI8KeH_vsQXQAdogmia13kg-U0JvyGu7bnYhTv-oX7ISUMxO5iKvLbilvdn3aCyNO2ehEsr8DPvgyCTiBx7u0yCGx6_3f2JtEajBoD1PkIBLYVJz03TzXPWiy-N9iR93wOQ.jpg"
+        "url": "https://cdn4.telesco.pe/file/EU5-CMLcOQwTY1szhKGQfVopiyrUqj--46hfABWPkpCnSpIzwQfaP7iKmRM4F2BYH_JUu_iLYnPo6ILZitGf38edsdF1Qc7PVWPndtSovuJ4wcY-heMn3sFKjQvYfRqPZDOb5Q1tTCoLEyLimePeUgT4QMkDvc8ztTCQcSeGTCgGaYvKaJNdzu1kZnfBQYvsG-6fBRlniLR2QhIvER1OUnSf7ZRISJPAiaFrBf9bnQJqg2HeUxNWaTW6AbPgL1yWYh54C4_GRs8ZRa8fTN_-81q-gEFrCsIYLG3628-hrylnWexhxeLyicnAK0I6JthnNLTs99XxXd_ykaiPV4EUCQ.jpg"
       },
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/RmSwzML-wBmKrUlTIz6aIUh81QgPr9l74hZfJ12ueLn0fxW2EQ9nO5DEPyXwFNmc625FylXBJnfTnzTLN6qxkYLQaOQGdSFsuTdKZB14leI-WiZ4eMACASBo_VPWi1bk1vg1dCPLdkTnFiLIHbomcWsj2OnAIBPNUaM3CUwRrmjcp-COduK4t2MOndD8pPxPLTE-MfTb8VlVZVCwPwzIiMKZf0ySuefEt8ryPm8xDczQtrmpVwm6_mc8JTpQ9zoqg6wwSNgNj5rh9lMel4wY1nrA69EMM7TbF9MMZyt9xxLzrE4nVbf46LZoVkpyK0i8NnEiAPfN422Jbotwq6lPdA.jpg"
+        "url": "https://cdn4.telesco.pe/file/ECo2yVZJcMRJv65RtEp7Wbg5XzPlk9LqfL2mGUDp9XwkS2VE62auZmMUKVi5qRbntrLm3UUosvdev2uNjnrpi6v18FlPArgpmQQFFa1BK8RPYavv0PwHBb1JSj4VisyH3AS7bEYgMSUYPU5RODyZo3qdMJhwgJwE9CkIgiftEnN56oY3gM5fZr1uJ1MSopIhfakVKFP8LT_RzkAsajOGZEkGDmMP7HEIg3qxHhNdL4rkVJsPJA0y_7KUo_omX3-J1WO7tqw4G94Gvxg7y-abmmZOY4kZyqx4SS7TU6evAIRUPFAlMwxnusZEH3z8S6dN3FSxZ2a07g6sl1rqdP8kYw.jpg"
       },
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/Ny26eldrO5YQ2Ka4vWnc1Ae60JOXRV3RBmjBzZ3C3wNL3YqiodbYCunVqvORQ2RLCgbPFWUx-Gxl0qeWJWbaEUs2AQnupiGIOuy9T6MenOb3BAiY-FuIvyLsSglokw-lJoXgdt8TRDfTW42axPnW_7SMV7pW0P-NUSDY7YAGZDLpWdOchH9EZJpHgoH0WGg7bHy597OSRJfDB7P5kTlavyBQLiveO_DqN-K8lpwxG5i3rB3W9PseDuDQkH9cCbnSsjUeUMZZ89-L7skTuutAfLRLbOjf-o2RbbhtdyphHL_otZFe3puR6H6rn_HYALM34KhhQc8FY5SahXe3gjXXJQ.jpg"
-      }
-    ]
-  },
-  {
-    "url": "https://t.me/vtrende_music/21957",
-    "timestamp": "2026-12-01T12:03:20+00:00",
-    "text": "<html><head></head><body><b>Scally Milano поменял почти все свои обложки для промо нового релиза</b><br><br></body></html>",
-    "media": [
-      {
-        "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/LtwoK3vnyax-tYtcAb2F89kfgwPpW-ILCFXAVwS-UfLkCi-ZGOEWCcPLX2G7ZxbXXeo5w5vE6XJyro8OX0Y6nXyFzPufEW4m3LLzvF3RLkWuoVEMvvYxZrubmLz34UMEg2T3V5CuiQ9UBs7K_NKD35xqX7uDRqoXeMWRIVzRWBkP149guUhX9Iz3QbhsvW1bulzJ4l2fZu01Wv-OSYn72a4WjjmxlNaFVGdBFmE0XalvsGN5Md80fK8VQSPWRk0qVdIh6mDy3R7enYKCznau3a3pfuiXZ8WHKI118S3MlxdyCAOjxeghx-_9XqVcrwBfbs79UIvPWpt7bz7ZAv84ww.jpg"
+        "url": "https://cdn4.telesco.pe/file/GLsvrAXA1Ad2bTjdoYctgJFGhavVjS8yXPKBidGbFtYmLm2d-0b37Q3tGMQEMvxw3Ihj1MiXdBrgaajOwp2ocFDIBCu9WvfOllFK3O4laQLx61dI8eyKw0lzIaTnuVS1c2qmOqLpFCEpWdSvNntFBt7mdM2PrGzKXAmTEWQnQnCAB--I2AWgNdkO4czn8QGBQcIii_yUC0dxBke5q4HgKecHeEZ_WHSOl_joys-Vr4gSdC4tLaCqPv2Dkv1F616beZlcVb56ZOpQFKojn2PKlKP8nFq_gLm6PNXYNwZJmHotxgEKZ7V9xnXvGrf0v35uXgaMdVmfYBZtLv-Sds4OXw.jpg"
       }
     ]
   },
@@ -279,15 +394,15 @@
     "media": [
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/McPwLzM4raJK2dYO9lt_cI7bT6unnUzYoy24BC2-2AzWY6To186gUCMamz0jHNEAqPHv82PXbIFAe2nKG_syedDNrZHvnZsdLfYv09l8W3fejg4atEG7TJlgMXAJ7oupUC_FjAi4jkgY4jhaiVGnbYXnbChHjMOkwVCUdz7Y0LqDJiKw8lYkDHmjm9nf8XMMNXK3kGDVZBU2kD2YYhggU91g2tlZWc0mvb7sYsOsREU16YFjFKHf3qCLhHtp23kFd4lwTR_wNc3KpXNQYjYb1aTuxzVKxwOdy-K7SX4uK8DL1fAh0t66MUU5Ki0hp60CJE5FSTD6pg4--9InvcznMw.jpg"
+        "url": "https://cdn4.telesco.pe/file/H5UYpjEp-AAa_s_ulmWOaewW-Do0Gh8Z1EmF05_P7Nwo-OvxVrf3UilYDYMhYClofXkYy-YDVdr299U6_c5m5r0jKns2iT5PVxeDc8GaOcuHIusb0-4ghYCNXJXM10a0fEJLNptFjdv8qw505xpkwJt2nO4ADIXU2tqJfQAabf-vBUil8c8B-etIUomNTFhlNqNNYb_LylReoaqUDIOHO7TE4W8XtGXNISxOHJDgel11AlfKQD2co6EGe65Uvo5Q_-LE_aZwbgmOlxUojkA6pgK35KDIhogTZR5e935S3r_sDwFLPMFyuVgJnceqDCTm95kZrtO6d5XOtUIq36wAeA.jpg"
       },
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/Nfe_raWNHTNk1jw6bgjL6KCzWlKlk1uCNlk96zuq_AnYD35LchAwTatwkb7hX4cXAxwbVY57h24mxvbaYH-MAACaV_WiI62gsWv7ger-Z7ul_1DasIwtQnPiI2u_9Yhz-g4zjxMchvv_JSB75wD22-rJNwMJ3u61ipQG7EAvrkhCXJHmafl7LKNBrR4pZC5j-9td6lumK7FKTY90lIv8jArSaKPLTtE5soYKTTTUD0d4DVT6aDRSzhFiOKRq6CHveYfhO5agK998BtVgMeLvnnMQj23FiCdKljtj6Q0G8cCi2RklsiDFnrllxQMBWR3s6mdr4lbAfiewei9rOK5AUw.jpg"
+        "url": "https://cdn4.telesco.pe/file/nj1L9rzb1X4x-01I_wWalTUibQVUb6cS62BgdMXfrrGlgjvNC8rru1gERWFrTT1wCejgPAb_rbQcyM0cj0kMpBAzpBFt0hUwCSzW8TfOJdI-wgMhav8EEUkTDug4jY6GuTaeie3dPK41STX_OwHiFEikUoN5FdyeJ8ivX189EwZ-J1xBjWCuZKuocuBdA2aFjwFW0FHx2gPt7jtWxYOTnspfrcB13fAt2_vv2XoNCgtpN7wnlGRC0lhDaJ7oM6bn8S99sG7Jj7UoQCHi7hsiqAM5zm_cT16cbNLBQdj7RNzgD0F1U_O-MNCkO8Q4ofpTc9BJTPTTB_-gUapfd0oAXg.jpg"
       },
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/sue--oMTHkJjBtQhGh0yPvbgLN_h9fGBr3uRN2sL9P_Hot2M_-crwa2GKCH8PiAVy7M6RzT2QLomSYWsAymo-yf2rcKYwP_2Usvri3uqGS-B92j2PtL02NnzpUqfBajMBw9dBeG2u8z0AgwqyLEY-HmImz9yhzs6B1xg15FUOVQglUurtCyKQV5iH17P84BBPrueMBUyy_uht4_SDJMs9wBMDsYYmNcRqjVWDYpEoUPuijQMuEVpqvb9N9BMuuXvIJXcisxfWscv_fySqk06a20VSw33eRDpkp1Q-mmCi1KQ5kX1dhDcO2FDb6GgFgPusvcBsa7dqqvat4jgKWqp9Q.jpg"
+        "url": "https://cdn4.telesco.pe/file/q3aEzPbXsbB4N5Okww-n4jGrrBpu88ZcB3lko8RT9doQQD3kG8xmh6KRc2uSarWCx4dQ4DJrbxq3FkNojKalW7q94OGJmFinRZSJA0F9JfdP757pnIIbG12mkqEUqF--kOX2W6gx-YI4BI_g2-8KKS2AN53iezkiq_Cv85leLcAXGX31RlslXroy2FSO3X6nsapuYG8CH5d0hjUmkK0SSn-MGpMU4uzp3ithawseu8nG7qeucQR6nn8gxzms7eC3Ubf7YSQC0boqXtLj_LfT74EQkyRp3cg5gZ4dAGAdNzhFDh6KNLxP2EREsWHyza1Wlpi1U-13lkAb8vBuN6J9WQ.jpg"
       }
     ]
   },
@@ -298,104 +413,11 @@
     "media": [
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/Dss-7nfPfFADpy5FQ_0o0OxP0Ewa6cI9OjWI_n-VnZ6pW4QbLA_Bw_zB5SqDAGIVhd3CI_XILSd7GWGVfx81MM5m74Q2xF0VO1zJY7b8Xp-HxkID7VqotYZPMdSyfNBIOSvAGDSgC09XIL9FsneCFq-SpQ7VleFiAgIre2Bz_5zBqzGdlZmZ-q2jHjPse7zGce-9Gxzb2X4EkPlCp_WgiN75jstL9gp_WyuQYKhjVJiiTEoLp3PFabcmwDmYKTzbMCu8UG_cwnBbD_vF8ZqXhhHkDxErIvOJUT47k9cHqgilFBZ0qhoTgET8nA_gG0lJQvadnwlGt3QZKMgsb0bDvw.jpg"
+        "url": "https://cdn4.telesco.pe/file/TQdJZ-b_HBmmxvMseE_CY5fH-U4ix9VKbmxsI5qBzdQHUOfop96q0n2xC-CruqZLLU7GKuTi4lCxZkvDFA7wjqrhXsmw4dLtedJi2O85dDi2e8fUZ9AOyDTiWzwLpdX4KrDf0Hxn1nzUz6AeAmlPWRyjhZ0h-A1xi0jmu79x5UCxyKIE8FhSpUsIlIbFi9R-gP44RhlEypSWAVcteRe31xc4T93UEVuoraXVzPwbll2IxNcZYtnqKggOoC-smRk08zV20b-wmKTH2naJmTARFK__pTAwoHH-DJRugDZDFQWkJP37SYXGVMp1DoSjTMkv8s16S-Yg86wfQ8u9xq272w.jpg"
       },
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/P2E6i3TmzPiP-xnvbF7AZg0xJZSqNwmibXtMhc24l5BXlK-1S7EUWnRmRqbnV7CbripWUiqyENajqntYaD-3TgFsa5wsYW9r5mQ59cjyxyB6AjdsHPwJZO2bWxOiEWx5hd6CGGtIdVLmg6GdGEEX6JlOWfx_h5uBkDBwNUPs1bOYCA3AEuK_cKGHQwmTBqUTvtnKkQzffYY3uIYVh8jE4Nn36oPIrpAVWlIUgvFqsgZYnNkkNOp3jkf14vQoCGlqRBOLJ4kDx7g_Fat738H4npRNgP-zl3L3LN3lgD9kzEPHbGhC0TRnalEdA3COl4x2GJIJ2Gs6t0rrmJfHnyaHPA.jpg"
-      }
-    ]
-  },
-  {
-    "url": "https://t.me/avenuegang1/13000",
-    "timestamp": "2026-11-30T17:13:47+00:00",
-    "text": "<html><head></head><body>Если вы думали, что в рэпе уже всё придумали, послушайте этот EP. Siky Umbrella(ex clout vito) врывается в игру с тем самым мрачным DMV-звучанием, которое сейчас разрывает Штаты. Автор не просто заимствует форму, а работает с самой сутью этого направления: сочетанием агрессии, иронии и эклектичного подхода к продакшену. Этот релиз можно назвать одним из первых качественных примеров DMV на нашем пространстве. Артисту удалось передать ту самую атмосферу «безумия», которая делает этот жанр таким притягательным для новой аудитории. Это смелый эксперимент, который удался.<br><br> - Anyway Welcome<br><br>SoundCloud LISTEN - <br><br>The Official Pages:<br>Telegram - <br>SoundCloud - <br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/C2A9.png')\"><b>©</b></i> 2026 Queency La Musique<br><br></body></html>",
-    "media": [
-      {
-        "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/hxxa65gxpMsTj56VkJEf46UFikx79sSqyjH5S9OOpg5Ygkr-w647okqL5NrFgVyWirlTjgQxzF8PYpuOfEKRhlAl4qVk77W-yWOKoSxAZSth7nbQEivjY79NqKGkY_itIZfOBHztGn_CaRrjyHVMI5vd14LjvR2hwnky5-xTjW59QeoQkx3jVKM7hvRQIGpRMv6AlmZ9SHNi9jYe6MPgXO2mDo1Ps4W6-BO6QAWTIBJMQf9q17jJFI04sa4YHMkUZVwHSvNHjiylltKW72J4hk8K9-qGuT-zEfpzJrtMp8bPDceH-j_tJAa9xXPZf8AlztBzfL2Si_5BzmbNp4p1xw.jpg"
-      }
-    ]
-  },
-  {
-    "url": "https://t.me/vtrende_music/21954",
-    "timestamp": "2026-11-30T15:04:08+00:00",
-    "text": "<html><head></head><body><b>Сегодня Дора отмечает свое 27-летие </b><br><br>Поздравим!<br><br></body></html>",
-    "media": [
-      {
-        "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/ffifbdLs29sFLwZEJeVpV9BFnZ-ateh1sMh_UrG52igy051jlbYWusP0StBskWLfaUJU7JU1BJl2HMQl0ko7C5pxJaGvUP8_0cda76MtmQ0_5gDw31gBTBobrplFNWggkjaaqh4sQR-eVLMAnkjPcwDMAcolcCNm4yJrStGRzJhMr_ywfJoIE8pieu1I6OW-f-trDqsnA8ab8FDvnniIN1jmwlLbMuzLwjHmlQMLorgbqKrxN9bmdA8AgXVFWsrv5LVzRkf0EI04FwbX5YQi-57CnovIF-xeXB0gziO-D8sRYs8K41RL879y_GVlczNUyvQHwnS66NeEWstaBcpOGQ.jpg"
-      }
-    ]
-  },
-  {
-    "url": "https://t.me/vtrende_music/21953",
-    "timestamp": "2026-11-30T13:59:25+00:00",
-    "text": "<html><head></head><body><b>Концерты Scally Milano в Европе отменяются </b><br><br><blockquote>спасибо ебаным общественникам в европе вы этого добились <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F918F.png')\"><b>👏</b></i><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F918F.png')\"><b>👏</b></i><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F918F.png')\"><b>👏</b></i><br><br>где ваша свобода слова европейская? мне одобрили визу и все было заебись, и теперь ее аннулировали<br>насколько же вы жалкие<br>вы не только мне плохо сделали, а людям которые меня ждут и купили билеты, где нахуй ваша свобода слова ответьте мне?<br><br>вы просто дрянь ебаная знайте и живите с этим вы просто жалкие хуесосы кто писал жалобы и пытался любым способом отменить мне всё и я не трогаю власть я трогаю ебаных хуесосов которые донесли это</blockquote><br><br></body></html>",
-    "media": [
-      {
-        "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/IElat2SoWR91s1hPOjODv22UbuP-NVGkbkee1DdEtQxvsQRQJn1IXwZzOudGq5CQjzEWuBM6EFxV9w5ZzAu6co5lXbFU5uw3_2Z5eWPVqgFkNlecNrfoxmp-yCI6d7KPJoFZFMyf7c3beUHK6VdcMx_VeHsh0qYh9W9Ko2uv5-h1j9nsoYImfW1tmU_jvz8eHx5IrNY8DCALIdQiDVUwQ2ceyOo2eAryVFnss373GW2z0EO2eLE2kcGv1TqfigRkK_QTsElz3uwTo-tJe40xzPpZ8pz4rB-ZhsrB2lzVxpdoWQFkJrNnSviaP98z1nx5WjrXXrMhLNTri3rtg1uGVg.jpg"
-      }
-    ]
-  },
-  {
-    "url": "https://t.me/avenuegang1/12991",
-    "timestamp": "2026-11-30T13:50:14+00:00",
-    "text": "<html><head></head><body><div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E280BC.png')\"><b>‼️</b></i> <b>Игроки GTA VI еб@нулись</b><br><br>После многих часов в игре фанаты начали видеть GTA VI во всём, что их окружает и даже там, где не ждёшь. В сети это уже прозвали GTA-дереализацией<br><br>Обычный чат поддержки в FedEx или прогулка с собакой начинают сильно напоминать геймплей</div></body></html>",
-    "media": [
-      {
-        "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/h3euSYU_zkf7Vui8R_k6mINxVt5_XHdYFQe90UYNEyPffT12opMNuUTUtudImwAJ9WhgkfNKHjycdgXFZkzTKOYUyG5Po95EkN3trKhk9MzfI7AwHZvtRIBqIT0pBstnINbhQyrnOBkf2TygjPUsMTNS0n10AydrN-995aX2inuoXtd79UmwBJUFm4FDHUv0eEsr84sytQYsDGrvR4CU88CSkztf0KZxMsFfo-vOgBKdA5zAG327AqNjge7VldLGTUv6cLorHhxDXlVEVCwKnPgLt2mHKu01eHlb0C79oVjMW-EyRAeCeq-d8Gsl8hm2VAc5RNK3Wy7-frnG-8lmlg.jpg"
-      },
-      {
-        "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/tHVyxOmiTod_vKVYJBlzrK_zJ7kFOShjgLuvjRn9VgioUpx2WMuEs64wzokaPs0zo9LmJIQ8Mrck9mHcXhNP6nnSVMaA--DFrV6pgZjBPf6d5IUv_-jp1Lo_07HQltScDMigG44Ok0eCV3-ijm6t4a86y679otkHh9y9CQTXDLghNy1KmklBtxejXnNNkVmKrDV0YaI-59J5_alIXUoiwsiCGbSHRVEDp_L5iv6c4A52GnPO19Jfj9WJkFQxkQxgqD_qZZTCe3dcJjGO1ZIuUE7qc6kfoygoVwTdFx6xmJqPjO3qqU3HEWwPjIUIiVuOy0WpmFoKd3imPQV9Bl40Hw.jpg"
-      },
-      {
-        "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/Hcg_TwdTVwbe45NhJ1gTEBtIInOKpdUuFccUGKA9rYNeWT0uHXv2zz3v0e2VZ4FzvrMIMiBVT1_kO1J8lGCDFEQkBsvnLVPNGNWpSgb_tPP7Iq5eVUF9ZkcqABYEHPaEqAOqOymxxIOjiIV9okIwi6BvFAUC_ek21MYiGDqbuyIvekZQqQdXQ-crJOLQshkr_o8neMDIsQO3jnoTaD-myCmcZcX7H0v-daJEVUVK8JA8RH_aad7FKJ-ZgBuc2eRuSTYmGaruYXy21mtFwO0cWdD_q7MM2Pub8CpNkh7VB4TB4USyEBcE1chE1sd1GE9R5pvA4MiqL8S0-lFexlB6UQ.jpg"
-      },
-      {
-        "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/Md0d0D4R2llCG0FrnRzvCYWdNVipqv3dhZaOcwes02GYxt4JOGKE9dMKczImH_PhU5z61qUWLiRlsDGnMOOND8Ly4BeW6hVOLaTlY5mncArLDOOtbaiP1ZZkjkfW8L1ToWLknlHgrbLjz4mpujihgmQulIZAsQsSxVivLkQZyxMWSrVB1f-ALQlA166nrZHFEp7YbzLpZesPrVy3cfisd-MZoWrIKxO4m28iFsIPhetKRyIa0BZH5YGbGiFd7MPYFExmgZJ0V02c0fMTmqJ98reKAKeo6vbjxrtOEdmunAQNZglOxVka0jmiW9Yg1rnMWnRHCjV5SvaDYzjCickLRQ.jpg"
-      },
-      {
-        "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/dCyMeQJqFrRgRHdXnM_P_hdChyofnAb4mOVw3SWM2QVk-gm5muUh3GATjmvvYQgxQvxNfb2gmwzcuprau9wob4RCSmOxsbeIOgYXnoHNSNU-uHY6uIQ1IMCbk0uB2keqKXi2nO2BnbM2vzeuvK7QefeuWqgcdBk44PbNcos1WLDjPy72hEA3cR8LUJAOuminiSzao4yyHN0bAUmx11nZv-tM5FB1dFKaMoeh6J8VoB1bfnceix84_EeJp6TaHkH45z2qvnKgx6yESeejE4qsfuBkj7IvzQ8SQSWu0yZAR-P99eTBRQepQQaktwEjXsPZKqHJR_upZLFmjzPHjLY9GA.jpg"
-      },
-      {
-        "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/FJ3FrEHtjfVc3fX5amZJPO1iD2wOZhPP3G1xx5VjQL3qZg_f8kMKEQzJzJumR90gUBlPPL1q8b7MV0y7f-fCNKQK0vnOAwLU7mg_tG9PnTWQ-WEOzeJqQa9u-VzBU77cTaa6NxfKTKleN_4c9VY9B3y5_ImBT5WwBw2tqBOTkmG2uFWOmZ5MkViLRqq0BcI4nbEsvfFyUKRPULpWJQBl3qmZbldej6VDNhSdjlXh-uoFyNmf7Pi38B8RGdIaYheDjx4NLyNZbcQAdM4fBH6IjdEgpRyQY2vaB9rWLahkaCYsiHRfyHMpXGrUCrJFQWG6xcuQnGAvt3E3EqWkYLFqpQ.jpg"
-      },
-      {
-        "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/vYzttgQqrkN-1THK26GhRy781Gzcfi6AopP2w_WgF-JzP81l3sMzrEo5HdBb1dQMatxlS4KFpojHmDXVr1LMk5VA7l0yChNG2D9T9-bpNTRdvRKjWuQyOilknKAd9oVxVKAW_drHR2NU9ofG7ltn-Ccth2BwABx3oeJi7S0QHPRkUnAk3CK6oXMdKmjaKMrLuwHw8xP7lFUnGAjgj9CPO8qxx-bpTOYcLKywfU-KD2RR73WbMCsnE7aiYs0D_tUJY2w6R1KtUyvUgQL-powYTJpy2hdHt-1Nr1oKopUwSE06ZAOWOqfK-DeLxOKaDHFtaQ39qHHcopBECBPe4D6N3g.jpg"
-      },
-      {
-        "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/KISzFTMdgfY7luqS_28GUuGcgG4hyaOTHGoe51v7yOeWf5RFEN0Bc7BB_Ux_ImiWMFQVMl31S_poosMnGBd6tLRRGCx25TKqffIlHcFWO4uDicD8bv1RCmEDNupAx3DbZCJA7_JoUslxzZ3jGKKx0pb6SClZpaPtoK-WIFCjR-W61nPzq-nEI2Wzm86CmKUe0Jubtd7IdJ5ib9EL8WC_Kcp7r2j12OhLueJ8GuuyLiEuWfRve3uIx0LmjbbEQis96nUWrU7Tb2aczOikb4bce0p88wiZZMnOYxjPXJcGHUYtJNz-3gdHOESWkXeJAP2q34p5wuNkWhTApG1zojwACg.jpg"
-      },
-      {
-        "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/fYA2T6rsVKTkJD_U4EAaIIJMybigzQi-IcOLBIhJ_TM2gCI2Kp8b8-nx6znXVPx2SyurvW88mMP4yfSBR98HR7UQen7QyMPooETZ-g20kKOn-wD4_fbBpsyiqVKt_ZbPafAEnsIY_GSmAE_FQ0yjPXnQEiEsPL5cv_PI0VNCe6ZnCOvN-HBVhvoFGSZO09YyJbhC6ou4n86p3ZFIRckxpqoKFAMtASX-H06-sucQbLVbKDU8xvN6Bxejop1rsG1UM9C62mD1yUGeaA7XJvvUgg799lB-hg-Pcu8xRbIIsRKt7z9JWGrXR-044Thqah8D5uKKDRvfFTvG6xodXWBAqg.jpg"
-      }
-    ]
-  },
-  {
-    "url": "https://t.me/vtrende_music/21951",
-    "timestamp": "2026-11-30T09:24:24+00:00",
-    "text": "<html><head></head><body></body></html>",
-    "media": []
-  },
-  {
-    "url": "https://t.me/vtrende_music/21948",
-    "timestamp": "2026-11-29T14:35:12+00:00",
-    "text": "<html><head></head><body><b>Kizaru зовет Платину кататься на сноуборде <br><br></b></body></html>",
-    "media": [
-      {
-        "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/fsP1Fwsqwn7CQPZDWHY17ddPLBYA9B5JlpKIjtgNXOVdd4TUZBmx3QZFsQxCROjOoIuQkTxrtfbAIbip6nACY8nUIN7Uo2nrd5HPecF4PD2l5XBevsTnFX5pab5ByGfN-KzOvZds_8xrbXw01puA7PmkJEATPq7Q2OEfeq6ECOyV9wsMXj0gus5oHwMBQdpws_5Us1N1LqY9x6V-XU9vFNGmJ4Y1mpqQHjpqzI6dzNbdw6B71MnME93f7f3zUyGxPsPqXwvjwgyKTMqBkCH0M-Ur9lrFKpNXcLcwznH-m3gu2s09f0TP7hbzP78mSiv4NYMvpAjwK2EFLTCdGyMDUQ.jpg"
+        "url": "https://cdn4.telesco.pe/file/k730S_7WKurLYwN5g6BtwovosP9ZR7KvtxA7XtgTKL6nHKTsBzL5RWGQG5Y089Tvt3pO3FVgWK_P5uDinH8oG7JgdXAZqu8zbdflanMUcl1vufpCUhgCZAtTY-9mF4QvAOR1Q3Las-buqDfH2nOgv0I7EJDq5WOMAsQYo-ACh-JiD8Sts2mPsau-hbPfIFkeTprkVyqfRZPSq9pggucDrnGKKs8lt03OBOQAuytr8Z0jeblt67wIVrIdrQ-TdCeg2Fj4aIKFWrIG3qeXJTZl5vYCO_wM11oKQeBzopeSgjRyO8D0pjOelEWVqlZ-nHp4nbJdFfPHG7_pQvLHNdaPhg.jpg"
       }
     ]
   },
@@ -406,7 +428,7 @@
     "media": [
       {
         "type": "photo",
-        "url": "https://cdn4.telesco.pe/file/OtbqtJu_qsaBFEoJA9D9YOC8c13ZlMGdv8KDsqkgVm1adnMUtqt9umVgMfgc4V3vuc4CSnp6yQmbCTw2Es9j5eC8G8I2ROmZ4GsQyTmWmBgKY7bN9Ygb55-Q1xSDkFGLP1v6ugZBw7CUL2FVEjXiVpVWd5CRWRQ0VWSCscwedhWcPdQnTANQWEu2Csbg-fZOSc0V7TF53ZGPwp9ZbhTRk2zjHBGORw2t1X8aNhFdWrlZ30ZVb3AsVy3FftgQHFFY8lopS2J8y1jzsv94i_ao7NCIzk1VPbC2tvWPvoxxfQayGdOLGLM8yzl2eGr4bCfgkIgSBXwVqJhTtOyyP8tcGg.jpg"
+        "url": "https://cdn4.telesco.pe/file/NOaE6ooYEwxJNi_EnVs3TB26oWc_m7sK8-jhIEYo2yNnHHuvtQl0WDD9mgGe8LxM4wyYXDEjxdZl1Z-YOzleP5FmEzwTLfFr8xkChBbRy4H09b_6PCEWoCnm-VIdUvMAnbj8tgZK8AXYd5ve_lLm0qOnnW6pN-He5RXGYRpE2cH60PVXsGc4XwxKF6UzMirtfGlFkIV6M9LUBaT9FThAnyRBjT6C5l40OBlrrZJZaOBT_aVUJYxDUv6Vfuh60w-xE5Abj5uykmCo2ANlHc_wkbwF4asKlUkhiCB6Lgie1GrPAbgGzmCQYPYKf8Q-jYYm2Xuo-E_asQ5tiV7cKU8s0g.jpg"
       }
     ]
   }
